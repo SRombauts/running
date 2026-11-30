@@ -1,6 +1,6 @@
 # Profil running
 
-Dernière mise à jour : 2026-11-27
+Dernière mise à jour : 2026-11-30
 
 ## Équipement
 
@@ -58,11 +58,13 @@ Dernière mise à jour : 2026-11-27
 
 ### FC au repos
 
-- Environ **65 bpm au repos** en moyenne début octobre 2026.
+- Environ **65 bpm au repos** en moyenne début octobre 2026 (historique).
+- Au 30 novembre 2026, pendant une semaine d'affûtage : **61 bpm de moyenne au repos selon la Garmin Venu 4**, contre **65 bpm selon la Fitbit Inspire 3** (valeurs communiquées par le coureur).
+- **FC de repos de travail : 61 bpm**, provisoirement ; réévaluer sur plusieurs semaines avec la Garmin. L'écart entre appareils ne démontre pas à lui seul une évolution physiologique.
 
 ### FC maximale
 
-- **FCmax de travail retenue : 198 bpm** (estimation opérationnelle, non mesure physiologique certaine).
+- **FCmax estimée à au moins 198 bpm ; FCmax de travail retenue : 198 bpm** (estimation opérationnelle, non mesure physiologique certaine ; valeur maximale réelle possiblement supérieure).
 - 3 octobre 2026, Foulée Suresnoise 5 km : FC durablement vers 185–190 bpm sur la fin et **pic affiché proche de 200 bpm** au sprint, sur montre Fitbit.
 - 16 octobre 2026, test 1 500 m : **plateau affiché à 198 bpm**, **mesuré avec la ceinture thoracique Garmin HRM 200** . Valeur plus fiable qu’une estimation optique au poignet, sans être une détermination certaine de la FCmax physiologique.
 - Deux observations concordantes autour de 198–200 bpm.
@@ -71,6 +73,7 @@ Utiliser **198 bpm pour les réglages provisoires des applications**.
 
 ### Zones d'entraînement
 
+- Réserve cardiaque de travail au 30 novembre 2026 : **137 bpm** (198 − 61).
 - Seuil aérobie non mesuré.
 - Seuil lactique non mesuré.
 - Les zones calculées à partir de la FCmax ou de la
