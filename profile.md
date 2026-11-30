@@ -174,6 +174,11 @@ Utiliser **198 bpm pour les réglages provisoires des applications**.
 - **Distance du parcours non vérifiée** : écart de 280 m (5,6 %) entre les 5 km annoncés et le GPS ; impossible d'en attribuer la cause avec ces seules données.
 - Objectif personnel de moins de 25 min atteint sur le chronométrage officiel ; [fiche de course](data/races/2026/2026-11-22-novembrun-5k.md).
 
+29 novembre 2026 — Cross du Figaro (épreuve annoncée de 5 km, Saint-Cloud) :
+- Strava : **4,88 km en 34'25"**, allure 7'03"/km, 85 m D+, FC moyenne/maximale 140/168 bpm.
+- Course conviviale sans objectif de performance, par temps très froid et pluvieux, sur terrain boueux et glissant, avec forte affluence.
+- Temps officiel et distance réelle non confirmés ; [fiche de course](data/races/2026/2026-11-29-cross-du-figaro-5k.md).
+
 ### Sortie longue de référence
 
 25 septembre 2026 :
@@ -229,12 +234,6 @@ avec une seule sortie de 15 minutes, puis reprise.
 - Détails : [plan Campus Coach 5 km](plans/2026-10-19-campus-coach-5km-novembrun.md), y compris la séance haut du corps adaptée. Le [programme antérieur Full Body](plans/2026-10-13-renforcement-musculaire-debutant.md) reste une référence d'exercices, **pas deux séances supplémentaires à cumuler**.
 
 ### Courses prévues
-
-- **29 novembre 2026 — Cross du Figaro 5 km (Saint-Cloud), départ à 11 h 30**
-  - **Participation confirmée par le coureur le 27 novembre 2026**.
-  - Course conviviale en groupe avec deux proches, dont une partenaire de la Memorun de septembre.
-  - Objectif : courir à allure tranquille, majoritairement en endurance fondamentale et en aisance respiratoire, autour de **32–33 min sur 5 km (6'24"–6'36"/km)**, repère indicatif et non objectif de performance.
-  - Accélération finale envisagée uniquement si les sensations et la récupération après la Novemb’Run du 22 novembre le permettent.
 
 - **19 décembre 2026 — Viens battre ton RP (bois de Vincennes, Paris)**
   - **Inscription confirmée le 15 novembre 2026**.
