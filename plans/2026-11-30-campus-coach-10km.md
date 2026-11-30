@@ -8,7 +8,7 @@ goal_distance_km: 10
 goal_race_date: 2027-02-07
 secondary_race_date: 2027-03-07
 race_registration: confirmed
-coverage: weeks_1_to_3
+coverage: weeks_1_to_4
 source: screenshots_shared_2026-11-30
 ---
 
@@ -22,7 +22,7 @@ Plan proposé par Campus Coach et transmis par le coureur sous forme de captures
 - Deuxième échéance : **10 km des Lions, Rueil-Malmaison, le 7 mars 2027**.
 - Échéance intermédiaire : **5 km « Viens battre ton RP », le 19 décembre 2026**, déjà inscrit dans le [profil](../profile.md) ; intégrée en semaine 3 comme compétition secondaire.
 
-Les dates et inscriptions sont issues du profil. Les captures couvrent les semaines 1 à 3, sans calendrier détaillé des jours de séance ni contenu des semaines ultérieures. Les dates de la semaine 3 (14 au 20 décembre) sont confirmées par le coureur ; celles des semaines 1 et 2 en sont déduites. La préparation entre les deux 10 km n'est pas encore documentée.
+Les dates et inscriptions sont issues du profil. Les captures couvrent les semaines 1 à 4, sans calendrier détaillé des jours de séance ni contenu des semaines ultérieures. Les dates des semaines 3 et 4 sont confirmées par le coureur ; celles des semaines 1 et 2 en sont déduites. La préparation entre les deux 10 km n'est pas encore documentée.
 
 ## Repères d'allure — semaine 1
 
@@ -164,6 +164,63 @@ Le détail totalise 66'30" en comptant toutes les récupérations affichées, co
 
 Séances prévues, aucune réalisation documentée à ce stade. Deux séances de difficulté maximale affichée (fractionné et compétition) dans la même semaine ; aucun espacement précis des séances n'est imposé par les captures.
 
-## Semaines suivantes
+## Semaine 4 — 21 au 27 décembre 2026
 
-À compléter à partir des prochaines captures Campus Coach, sans extrapoler le contenu du programme.
+Source : quatre captures Campus Coach transmises le 30 novembre 2026 ; dates confirmées par le coureur. Allure EF : **6'16"–6'46"/km**, toujours sous 75 % de FCmax selon la consigne de l'application. Allure 10 km inchangée à **4'45"/km**. Nouvelle allure VMA affichée : **4'03"/km** (environ 14,8 km/h ; prescription Campus Coach, pas une nouvelle mesure de VMA).
+
+| Séance | Durée affichée | Distance estimée | Difficulté | Programme annoncé |
+|---|---:|---:|---:|---|
+| 1. Endurance fondamentale | 30 min | 4,60 km | 1/5 | 30 min à 6'16"–6'46"/km |
+| 2. Force + allure 10 km (séance clé) | 59 min | 9,45 km | 4/5 | 20 min EF ; 2 × (30 s rapide + 2'30" lent) ; 1 min VMA à 4'03"/km + 2 min lent ; 4 × (4 min à 4'45"/km + 1 min lent) ; 10 min EF |
+| 3. Renforcement (séance clé) | 15 min | — | 3/5 | Circuit de 5 exercices à effort modéré, détail ci-dessous |
+| 4. Sortie longue (séance clé) | 55 min | 8,44 km | 1/5 | 55 min à 6'16"–6'46"/km, intégralement en EF |
+
+**Volume théorique :** 3 sorties, 144 min (2 h 24) et 22,49 km estimés ; 15 min de renforcement affichées, soit 159 min (2 h 39) au total. Ce volume est celui du programme avant adaptation aux vacances.
+
+### Séance 2 — Force + allure 10 km
+
+1. Échauffement : 20 min EF à 6'16"–6'46"/km.
+2. Force : 2 × (30 s à intensité maximale + 2'30" en footing très lent).
+3. VMA : 1 min à 4'03"/km, puis 2 min en footing lent.
+4. Allure spécifique : 4 × (4 min à 4'45"/km + 1 min en footing lent).
+5. Retour au calme : 10 min EF à 6'16"–6'46"/km.
+
+Total : 59 min avec toutes les récupérations affichées. Le travail spécifique 10 km redescend de 27 min en S3 à 16 min en S4 ; une fraction d'une minute à allure VMA est introduite.
+
+### Séance 3 — Renforcement
+
+Aucun matériel nécessaire. Un bloc de cinq exercices enchaînés sans pause, chacun pendant **45 s à effort modéré** :
+
+1. Flexion de genou.
+2. Déplacements latéraux.
+3. Extension de mollet penché.
+4. Gainage frontal.
+5. Gainage latéral.
+
+Récupération : 1 min entre les séries. Comme en S2, le texte annonce 4 séries et le pictogramme en affiche 5. Quatre séries représentent 15 min d'exercices, ou 18 min avec les trois récupérations ; cinq séries représentent 22'45" avec les quatre récupérations. La durée affichée de 15 min ne suffit donc pas à lever l'ambiguïté. Retenir provisoirement quatre séries comme en S2, sans obligation de terminer le volume si la technique se dégrade. Le coach insiste sur la maîtrise technique plutôt que la recherche d'intensité.
+
+### Séance 4 — Sortie longue
+
+55 min intégralement en EF, contre 45 min en S2 (dernière sortie longue prescrite). Le coach privilégie la progression de la durée et de l'aisance.
+
+### Contraintes et suivi
+
+Le coureur prévoit une disponibilité réduite à partir de cette semaine en raison des vacances de Noël, une autre activité prévue le mercredi 23 décembre au soir, puis une période de ski. Le volume de course réellement effectué devrait être inférieur au programme. Les séances affichées restent conservées comme référence initiale, sans report automatique des séances manquées. Aucune réalisation n'est documentée à ce stade.
+
+## Synthèse du premier bloc (30 novembre au 27 décembre 2026)
+
+| Semaine | Distance prévue (km) | Temps de course affiché | Sortie longue | Travail spécifique 10 km | Allure EF |
+|---|---:|---|---|---|---|
+| S1 | 19,67 | 126 min | 40 min | 5 × 4 min = 20 min | 6'18"–6'48"/km |
+| S2 | 21,49 | 138 min | 45 min | 4 × 6 min = 24 min | 6'18"–6'48"/km |
+| S3 | 20,31 | 96 min + compétition | Remplacée par le 5 km | 3 × 9 min = 27 min | 6'17"–6'47"/km |
+| S4 | 22,49 | 144 min | 55 min | 4 × 4 min = 16 min | 6'16"–6'46"/km |
+
+Total théorique : **83,96 km**, dont 5 km de compétition, hors éventuel échauffement et retour au calme de cette dernière. Les volumes ne sont pas des réalisations.
+
+## Semaines suivantes — plan à réévaluer après les vacances
+
+Le coureur a explicitement choisi de ne pas documenter les prescriptions au-delà du 27 décembre pour l'instant : il prévoit une réduction du volume de course pendant les vacances de Noël et la période de ski, et s'attend à ce que Campus Coach remanie la suite selon les activités réellement effectuées. Cette révision est anticipée, mais pas encore confirmée par l'application.
+
+Reprendre la documentation à partir du programme actualisé après les vacances, sans extrapoler les semaines suivantes ni considérer les séances non effectuées comme à rattraper. Les objectifs des 7 février et 7 mars 2027 restent inchangés.
+
