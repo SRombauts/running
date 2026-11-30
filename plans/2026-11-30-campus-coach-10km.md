@@ -8,7 +8,7 @@ goal_distance_km: 10
 goal_race_date: 2027-02-07
 secondary_race_date: 2027-03-07
 race_registration: confirmed
-coverage: weeks_1_to_2
+coverage: weeks_1_to_3
 source: screenshots_shared_2026-11-30
 ---
 
@@ -20,9 +20,9 @@ Plan proposé par Campus Coach et transmis par le coureur sous forme de captures
 
 - Course cible : **10 km des Champs-Élysées, Paris, le 7 février 2027**.
 - Deuxième échéance : **10 km des Lions, Rueil-Malmaison, le 7 mars 2027**.
-- Échéance intermédiaire : **5 km « Viens battre ton RP », le 19 décembre 2026**, déjà inscrit dans le [profil](../profile.md) ; adaptation du programme non documentée à ce stade.
+- Échéance intermédiaire : **5 km « Viens battre ton RP », le 19 décembre 2026**, déjà inscrit dans le [profil](../profile.md) ; intégrée en semaine 3 comme compétition secondaire.
 
-Les dates et inscriptions sont issues du profil. Les captures couvrent les semaines 1 et 2, sans calendrier détaillé des jours de séance ni contenu des semaines ultérieures. La première semaine est rattachée au 30 novembre, date de transmission, par hypothèse. La préparation entre les deux 10 km n'est pas encore documentée.
+Les dates et inscriptions sont issues du profil. Les captures couvrent les semaines 1 à 3, sans calendrier détaillé des jours de séance ni contenu des semaines ultérieures. Les dates de la semaine 3 (14 au 20 décembre) sont confirmées par le coureur ; celles des semaines 1 et 2 en sont déduites. La préparation entre les deux 10 km n'est pas encore documentée.
 
 ## Repères d'allure — semaine 1
 
@@ -116,6 +116,53 @@ Récupération : 1 min entre les séries.
 ### Suivi
 
 Séances prévues, aucune réalisation documentée à ce stade.
+
+## Semaine 3 — 14 au 20 décembre 2026
+
+Source : quatre captures Campus Coach transmises le 30 novembre 2026 ; dates de la semaine confirmées par le coureur. L'EF évolue de 6'18"–6'48"/km à **6'17"–6'47"/km** ; le repère de 75 % de FCmax et l'allure spécifique de 4'45"/km restent inchangés.
+
+| Séance | Durée affichée | Distance estimée ou annoncée | Difficulté | Programme annoncé |
+|---|---:|---:|---:|---|
+| 1. Renforcement (séance clé) | 15 min | — | 3/5 | Deux blocs à effort intense, détail ci-dessous |
+| 2. Endurance fondamentale | 30 min | 4,59 km | 1/5 | 30 min à 6'17"–6'47"/km |
+| 3. Force + allure 10 km (séance clé) | 66 min | 10,72 km | 5/5 | 15 min EF ; 3 × (30 s rapide + 2'30" lent) ; 3 × (9 min à 4'45"/km + 3'30" lent) ; 5 min EF |
+| 4. Course intermédiaire (compétition) | Non précisée | 5 km | 5/5 | 5 km « Viens battre ton RP », samedi 19 décembre ; allure non précisée |
+
+**Volume prévu :** 3 sorties de course, 20,31 km (15,31 km estimés à l'entraînement + 5 km de compétition), hors éventuel échauffement et retour au calme de la compétition non détaillés. 96 min de course hors compétition, plus 15 min de renforcement. Durée totale hebdomadaire inconnue. Pas de sortie longue distincte affichée cette semaine.
+
+### Séance 1 — Renforcement
+
+Aucun matériel nécessaire. Exercices enchaînés sans pause au sein de chaque série, tous à effort intense.
+
+**Bloc 1 — 3 séries :**
+- Flexion de genou : 14 répétitions.
+- Déplacements latéraux : 14 répétitions.
+- Extension de mollet penché : 14 répétitions.
+- Récupération : 1 min entre les séries.
+
+**Bloc 2 — 2 séries :**
+- Flexion de genou excentrique : 7 répétitions.
+- Extension mollet excentrique : 7 répétitions.
+- Récupération : 1'30" entre les séries.
+
+Par rapport à S1, les répétitions par exercice passent de 10 à 14 dans le premier bloc (+40 %) et de 6 à 7 dans le second. Le comptage par côté n'est pas précisé.
+
+### Séance 3 — Force + allure 10 km
+
+1. Échauffement : 15 min EF à 6'17"–6'47"/km.
+2. Force : 3 × 30 s à intensité maximale, avec 2'30" de récupération en footing très lent à chaque fois.
+3. Allure spécifique : 3 × 9 min à 4'45"/km, avec 3'30" de récupération lente à chaque fois.
+4. Retour au calme : 5 min EF à 6'17"–6'47"/km.
+
+Le détail totalise 66'30" en comptant toutes les récupérations affichées, contre 66 min au récapitulatif. Le travail à allure 10 km passe de 24 min en S2 à 27 min en S3 (+12,5 %), avec des fractions de 9 min au lieu de 6 min. Difficulté affichée : 5/5 au lieu de 4/5.
+
+### Séance 4 — Compétition intermédiaire
+
+**Samedi 19 décembre 2026 — 5 km « Viens battre ton RP », bois de Vincennes (Paris)**, inscription confirmée (voir [profil](../profile.md)). Campus Coach classe cette compétition comme course secondaire dans la préparation du 10 km et renvoie à son article sur les courses secondaires pour adapter l'allure. Les captures ne donnent aucun objectif chronométrique, aucune allure prescrite ni protocole d'échauffement pour cette course.
+
+### Suivi
+
+Séances prévues, aucune réalisation documentée à ce stade. Deux séances de difficulté maximale affichée (fractionné et compétition) dans la même semaine ; aucun espacement précis des séances n'est imposé par les captures.
 
 ## Semaines suivantes
 
