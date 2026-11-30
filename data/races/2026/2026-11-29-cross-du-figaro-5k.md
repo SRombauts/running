@@ -5,6 +5,8 @@ event: "Cross du Figaro"
 distance_km: 5
 distance_source: announced_event_distance
 distance_verified: false
+duration_seconds: 2044
+time_source: official_reported_by_runner
 gps_distance_km: 4.88
 gps_duration_seconds: 2065
 gps_source: Strava
@@ -25,7 +27,8 @@ recording_device: "Garmin Venu 4"
 
 - Domaine national de Saint-Cloud ; activité Strava débutée à 11 h 39.
 - Objectif prévu : sortie conviviale, à allure tranquille, sans recherche de performance ; repère indicatif de 32–33 min, avec accélération finale éventuelle.
-- Temps officiel à la puce et classement non communiqués ; distance réelle du parcours non vérifiée.
+- Temps officiel communiqué par le coureur : **34 min 04 s** (2 044 s). Type de chronométrage (puce ou pistolet) et classement non précisés ; distance réelle du parcours non vérifiée.
+- Écart de 21 s avec le temps Strava (34'25") ; cause non établie.
 
 ## Enregistrement Strava
 
@@ -66,4 +69,4 @@ recording_device: "Garmin Venu 4"
 
 ## Provenance et limites
 
-Quatre captures Strava et ressenti communiqués le 30 novembre 2026. Garmin Venu 4 identifiée comme appareil d'enregistrement ; utilisation effective de la ceinture HRM 200 non confirmée pour cette activité. Pas d'export FIT ni de résultat officiel fourni. Les 4,88 km GPS diffèrent de 120 m (2,4 %) des 5 km annoncés ; la cause de cet écart n'est pas établie.
+Quatre captures Strava et ressenti communiqués le 30 novembre 2026. Garmin Venu 4 identifiée comme appareil d'enregistrement ; utilisation effective de la ceinture HRM 200 non confirmée pour cette activité. Pas d'export FIT ni de justificatif du chronométreur fourni ; temps officiel déclaré par le coureur le 30 novembre 2026. Les 4,88 km GPS diffèrent de 120 m (2,4 %) des 5 km annoncés ; la cause de cet écart n'est pas établie.

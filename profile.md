@@ -175,9 +175,10 @@ Utiliser **198 bpm pour les réglages provisoires des applications**.
 - Objectif personnel de moins de 25 min atteint sur le chronométrage officiel ; [fiche de course](data/races/2026/2026-11-22-novembrun-5k.md).
 
 29 novembre 2026 — Cross du Figaro (épreuve annoncée de 5 km, Saint-Cloud) :
+- Temps officiel communiqué par le coureur : **34'04"**.
 - Strava : **4,88 km en 34'25"**, allure 7'03"/km, 85 m D+, FC moyenne/maximale 140/168 bpm.
 - Course conviviale sans objectif de performance, par temps très froid et pluvieux, sur terrain boueux et glissant, avec forte affluence.
-- Temps officiel et distance réelle non confirmés ; [fiche de course](data/races/2026/2026-11-29-cross-du-figaro-5k.md).
+- Distance réelle non confirmée ; [fiche de course](data/races/2026/2026-11-29-cross-du-figaro-5k.md).
 
 ### Sortie longue de référence
 
