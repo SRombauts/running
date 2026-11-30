@@ -74,25 +74,18 @@ Utiliser **198 bpm pour les réglages provisoires des applications**.
 
 ### Zones d'entraînement
 
-- Réserve cardiaque de travail au 30 novembre 2026 : **137 bpm** (198 − 61), contre 133 bpm avec la FC au repos Fitbit de 65 bpm.
-- Seuil aérobie et seuil lactique non mesurés.
-- **Méthode proposée : Karvonen (% RFC)**, FC cible = 61 + fraction × 137. Les pourcentages ne déterminent pas à eux seuls les seuils physiologiques.
-- Découpage personnalisé provisoire proposé pour la course à pied, privilégiant une endurance facile compatible avec les séances observées. Ce ne sont ni les zones Garmin par défaut ni un découpage physiologique validé.
+- **Configuration retenue le 30 novembre 2026 : zones Garmin par défaut en % de FC maximale**, avec une FCmax de travail de 198 bpm. Retour aux réglages standard décidé par le coureur.
 
-| Zone | % RFC (bornes) | BPM (bornes arrondies, non chevauchantes) | Usage indicatif |
-|---|---:|---:|---|
-| Z1 | 40–50 % | 116–129 | Récupération / très facile |
-| Z2 | 50–65 % | 130–149 | Endurance fondamentale |
-| Z3 | 65–80 % | 150–170 | Endurance soutenue / tempo |
-| Z4 | 80–90 % | 171–183 | Effort intense |
-| Z5 | 90–100 % | 184–198 | Effort très intense |
+| Zone | % FCmax | BPM approximatifs |
+|---|---:|---:|
+| Z1 – Échauffement | 50–59 % | 99–118 |
+| Z2 – Facile | 60–69 % | 119–138 |
+| Z3 – Aérobie | 70–79 % | 139–157 |
+| Z4 – Seuil | 80–89 % | 158–177 |
+| Z5 – Maximum | 90–100 % | 178–198 |
 
-- Sous 116 bpm : intensité inférieure à Z1 ; les bornes en bpm sont arrondies au plus proche avant répartition.
-- **EF : viser initialement environ 125–140 bpm**, avec 145–150 bpm comme repère haut à vérifier par la conversation et le ressenti ; ne pas accélérer uniquement pour atteindre Z2. Les footings du 21 octobre (121 bpm) et du 27 novembre (130 bpm) illustrent des efforts faciles ; la limite aérobie reste inconnue. Les sorties faciles doivent rester faciles musculairement aussi.
-- Ne pas assimiler Z4 au seuil lactique mesuré ; utiliser allure et ressenti pour le fractionné, compte tenu du retard de la FC.
-- Réglages Venu 4 proposés : FCmax 198 bpm ; FC au repos personnalisée 61 bpm (à réévaluer après plusieurs semaines) ; zones de course à pied basées sur **% RFC** avec limites 40/50/65/80/90/100 %. Ne pas inventer de FC au seuil lactique. Contrôler les nouvelles estimations automatiques de FCmax avec la ceinture HRM 200 avant de modifier la référence.
-- [Manuel Garmin Venu 4 — zones cardiaques](https://www8.garmin.com/manuals/webhelp/GUID-2CF5620C-E585-4E0A-9CC3-9565533EEE4D/FR-FR/GUID-30C91919-943C-44E9-8048-901AC0881AEA.html).
-- Réévaluer les zones avec les observations de terrain, la conversation, la fatigue et éventuellement un test de seuil ; ne pas modifier rétrospectivement les données brutes.
+- Bornes en bpm arrondies au plus proche et réparties sans chevauchement.
+- Les seuils aérobie et lactique ne sont pas mesurés ; les zones Garmin restent des repères conventionnels, à interpréter avec le ressenti et la respiration.
 
 ## Capacités actuelles
 
