@@ -1,7 +1,7 @@
 ---
 date: 2026-11-30
 type: training-plan
-status: proposed
+status: superseded
 provider: Campus Coach
 activity: running
 goal_distance_km: 10
@@ -15,6 +15,8 @@ source: screenshots_shared_2026-11-30
 # Campus Coach — préparation 10 km, février et mars 2027
 
 ## Statut et origine
+
+**Historique — plan remplacé le 1er décembre 2026.** Le coureur a reconfiguré Campus Coach pour faire du 5 km du 19 décembre son objectif principal. Le [plan actif de préparation 5 km](2026-12-01-campus-coach-5km-rp.md) remplace les prescriptions restantes, y compris le fractionné de la semaine 1 (substitution personnelle par S60 + allure 5 km). Le nouveau cycle 10 km débute le 3 janvier 2027 selon la déclaration du coureur ; les inscriptions des 7 février et 7 mars restent inchangées. Les prescriptions initiales ci-dessous sont conservées sans réécriture rétroactive et ne sont plus à suivre en parallèle.
 
 Plan proposé par Campus Coach et transmis par le coureur sous forme de captures d'écran le 30 novembre 2026. Ce document consigne les prescriptions de l'application, distinctes des activités effectivement réalisées. Il sera complété au fil des semaines communiquées.
 

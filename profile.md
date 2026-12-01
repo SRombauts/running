@@ -1,6 +1,6 @@
 # Profil running
 
-Dernière mise à jour : 2026-11-30
+Dernière mise à jour : 2026-12-01
 
 ## Équipement
 
@@ -236,7 +236,9 @@ avec une seule sortie de 15 minutes, puis reprise.
   - **Rendez-vous / retrait du dossard : chapiteau, Plaine des Jeux du Polygone, route de la Pyramide, 75012 Paris**, à proximité de l'anneau Raymond-Poulidor (source : [page officielle FFA](https://www.athle.fr/contenu/championnats-de-france-du-5-km-2027-paris/7183)).
   - Accès conseillé : bus 112 ou 201, arrêt Plaine de la Faluère (~100 m) ; métro 1, Château de Vincennes (~1,5 km). Vérifier les éventuelles précisions envoyées par e-mail avant la course.
   - Épreuve gratuite, chronométrée par puce, avec départ libre entre 9 h et 12 h.
-  - Objectif chronométrique personnel non précisé à ce stade.
+  - **Objectif principal au 1er décembre : moins de 24 min**, stratégie de travail discutée à 23'40" ; cible Campus Coach affichée : 22'45" (4'33"/km), non validée par une course de distance confirmée.
+  - Objectif physiologique secondaire : observer une FC très élevée en fin de course et tenter de reproduire ou dépasser les 198 bpm avec la ceinture HRM 200, sans forcer une valeur cardiaque au détriment de la performance ou de la sécurité.
+  - [Plan actif Campus Coach 5 km](plans/2026-12-01-campus-coach-5km-rp.md) : transition adaptée du 30 novembre au 6 décembre, puis deux semaines de préparation spécifique et d'affûtage (7–20 décembre). Le nouveau cycle 10 km est programmé à partir du 3 janvier 2027 ; inscriptions de février et mars inchangées. L'[ancien plan 10 km](plans/2026-11-30-campus-coach-10km.md) est conservé à titre historique.
 
 - **7 février 2027 — 10 km des Champs-Élysées (Paris)**
   - Inscription confirmée, catégorie non licencié.

@@ -1,0 +1,99 @@
+---
+date: 2026-12-01
+type: training-plan
+status: active
+provider: Campus Coach
+activity: running
+goal_distance_km: 5
+goal_race_date: 2026-12-19
+race_registration: confirmed
+coverage: transition_week_and_two_week_5km_plan
+source: screenshots_shared_2026-12-01
+---
+
+# Campus Coach — préparation du 5 km « Viens battre ton RP », 19 décembre 2026
+
+## Changement de priorité au 1er décembre
+
+Le coureur a reconfiguré Campus Coach : le 5 km du 19 décembre devient l'objectif principal, et non une compétition secondaire. Les objectifs 10 km du 7 février et du 7 mars 2027 restent prévus ; leur préparation dans l'application est désormais programmée à partir du **3 janvier 2027**, après la période de vacances et de ski. Le contenu de ce nouveau cycle 10 km n'est pas encore communiqué.
+
+Le plan 5 km Campus Coach couvre uniquement les **7–20 décembre (deux semaines)** ; l'application ne réadapte pas la semaine en cours (30 novembre–6 décembre), toujours affichée comme semaine 1 sur 10 de l'ancien plan. Le coureur décide donc de remplacer manuellement son fractionné « Force + allure 10 km » de cette semaine par une copie de « S60 + allure 5 km » de la semaine suivante. Il envisage éventuellement de renforcer la deuxième séance spécifique selon le retour de la première, sans modification arrêtée à ce jour. L'[ancien plan 10 km](2026-11-30-campus-coach-10km.md) reste une référence historique, et non un programme à cumuler avec celui-ci.
+
+## Objectifs et repères
+
+- Objectif personnel principal : **moins de 24 min (4'48"/km)** ; repère de stratégie discuté : 23'40" (4'44"/km).
+- **Cible affichée par Campus Coach : 22'45" (4'33"/km)** ; le résumé affiche 22 min, le détail 22'45". C'est une cible de l'application, pas une performance acquise. Le 22'47" officiel de la Novemb’Run est à interpréter avec la distance GPS de 4,72 km et la distance réelle non confirmée.
+- Objectif secondaire : observer en fin de course une FC très élevée et éventuellement un plateau malgré l'accélération, et tenter de reproduire ou dépasser les 198 bpm de référence avec la ceinture HRM 200. La FC ne doit pas être un objectif à forcer au détriment de la performance ou de la sécurité ; un plateau ou son absence ne démontre pas à lui seul l'effort maximal.
+- EF : **6'18"–6'48"/km** dans les captures du nouveau plan ; rester sous 75 % de FCmax selon Campus Coach (148,5 bpm avec la FCmax de travail de 198), et adapter à la forme du jour.
+- Seuil 60 (S60) : **4'53"/km** ; allure 5 km : **4'33"/km** ; récupération lente sans allure chiffrée.
+
+## Semaine de transition — 30 novembre au 6 décembre (S1)
+
+| Séance | Durée | Distance | Difficulté | Statut / programme |
+|---|---:|---:|---:|---|
+| 1. Renforcement (clé) | 15 min | — | 3/5 | Ancienne prescription maintenue, détail ci-dessous |
+| 2. EF | 30 min | 4,58 km | 1/5 | Prévue ; 6'18"–6'48"/km |
+| 3. S60 + allure 5 km | 57 min | 9,41 km | 5/5 | **Adaptation personnelle décidée**, copie exacte de la S2 du nouveau plan ; remplace Force + allure 10 km (56 min, 8,98 km, 4/5) |
+| 4. Sortie longue (clé) | 40 min | 6,11 km | 1/5 | **Réalisée le 30 novembre** ; voir ci-dessous |
+
+Volume théorique adapté : **127 min de course, 20,10 km**, plus 15 min de renforcement. Distances estimées de l'application. L'aperçu Campus Coach indique une activité terminée, 39 min et 6,1 km. La [fiche de la sortie du 30 novembre](../data/runs/2026/2026-11-30-long.md) donne 6,13 km en 39'57" de déplacement, 40'02" écoulées, FC moyenne/max. 132/146 bpm (HRM 200), 23 m D+. En remplaçant l'estimation de cette sortie par la mesure réelle, le total projeté est de **20,12 km**, et le temps de course restant prescrit est de 87 min (57 + 30). Ne pas ajouter une seconde sortie longue.
+
+### Renforcement S1 (prescription initiale)
+
+Sans matériel ; deux blocs enchaînant les exercices sans pause. Bloc 1 : 3 séries de flexion de genou, déplacements latéraux, extension de mollet penché (10 répétitions de chaque, effort intense), 1 min de récupération entre séries. Bloc 2 : 2 séries de flexion de genou excentrique et extension mollet excentrique (6 répétitions de chaque, effort intense), récupération 1'30" entre séries. Voir l'ancien plan pour la source du détail.
+
+### Fractionné de remplacement — S60 + allure 5 km
+
+Identique à la séance 3 de la S2 ci-dessous : 20 min EF ; 3 × (4 min à 4'53"/km + 1'30" lent) ; 2'30" lent supplémentaires ; 8 min à 4'33"/km ; 10 min EF. Total 57 min, dont 12 min S60 et 8 min allure 5 km. Ce remplacement est décidé par le coureur, pas par l'application.
+
+## Semaine 2 — 7 au 13 décembre (semaine 1/2 du nouveau plan)
+
+| Séance | Durée | Distance estimée | Difficulté | Programme |
+|---|---:|---:|---:|---|
+| 1. Renforcement (clé) | 15 min | — | 1/5 | Deux blocs, détail ci-dessous |
+| 2. EF | 40 min | 6,11 km | 1/5 | 40 min à 6'18"–6'48"/km |
+| 3. S60 + allure 5 km | 57 min | 9,41 km | 5/5 | 20 min EF ; 3 × (4 min S60 + 1'30" lent) ; 2'30" lent ; 8 min allure 5 km ; 10 min EF |
+| 4. EF | 30 min | 4,58 km | 1/5 | 30 min à 6'18"–6'48"/km |
+
+Volume théorique : **127 min de course et 20,10 km**, plus 15 min de renforcement (142 min au total). Pas de sortie longue distincte ; le footing de 40 min remplit le rôle de sortie facile la plus longue. Campus Coach recommande de rester en EF autour de la grosse séance test et d'éviter une fatigue excessive.
+
+### Renforcement S2
+
+Sans matériel. **Bloc 1, 2 séries** : flexion de genou, déplacements latéraux, extension de mollet penché, chacun 10 répétitions à effort modéré ; 1'30" entre séries. **Bloc 2, 2 séries** : flexion de genou excentrique et extension mollet excentrique, chacun 5 répétitions à effort intense. Le résumé hebdomadaire indique 2 min de récupération entre séries du bloc 2, l'écran détaillé indique 1'30". Les deux indications sont conservées ; une récupération de 2 min est une option prudente. Comptage par côté non précisé.
+
+### Séance test S60 + allure 5 km (détail)
+
+1. 20 min EF à 6'18"–6'48"/km.
+2. 3 × (4 min à 4'53"/km + 1'30" de footing lent).
+3. 2'30" de footing lent supplémentaire, soit 4 min de récupération après la dernière fraction S60 en comptant sa récupération propre.
+4. 8 min continues à 4'33"/km (environ 1,76 km), après pré-fatigue S60.
+5. 10 min EF à 6'18"–6'48"/km.
+
+Total exact : 57 min = 30 min EF + 7 min de récupération lente + 12 min S60 + 8 min spécifique. La séance est une évaluation de la tolérance à l'allure 5 km sous pré-fatigue, pas un test de 5 km maximal. Répéter la séance à l'identique offre une comparaison utile ; un durcissement reste une possibilité évoquée par le coureur, pas une prescription confirmée.
+
+## Semaine 3 — 14 au 20 décembre (semaine 2/2 du nouveau plan, affûtage)
+
+| Séance | Durée | Distance estimée / annoncée | Difficulté | Programme |
+|---|---:|---:|---:|---|
+| 1. EF | 25 min | 3,82 km | 1/5 | 25 min à 6'18"–6'48"/km |
+| 2. EF + lignes droites | 20 min | 2,99 km | 1/5 | 15 min EF ; 3 × (15 s rapide + 45 s lent) ; 2 min EF |
+| 3. Compétition 5 km — 19 décembre | 22 min affichées ; 22'45" au détail | 5 km | 5/5 | Cible Campus Coach 4'33"/km |
+
+Volume théorique : **11,81 km**, dont 5 km de compétition ; **45 min d'entraînement hors course**, puis 22'45" si la cible de l'application est atteinte (total 67'45"). Échauffement et retour au calme de la compétition non détaillés : ne pas les considérer inclus dans cette estimation. Aucune séance de renforcement ni de fractionné long prévue. Lignes droites facultatives en cas de fatigue importante ; vitesse exacte non précisée. Le conseil de course privilégie un début rapide mais maîtrisé, puis l'acceptation progressive de l'inconfort.
+
+## Synthèse et organisation proposée (non validée)
+
+| Semaine | Distance théorique | Temps de course | S60 | Allure 5 km hors compétition | Renforcement |
+|---|---:|---:|---:|---:|---:|
+| 30 nov.–6 déc. | 20,10 km | 127 min | 12 min | 8 min | 15 min |
+| 7–13 déc. | 20,10 km | 127 min | 12 min | 8 min | 15 min |
+| 14–20 déc. | 11,81 km | 45 min + 5 km | 0 | 0 (3 × 15 s rapides non chiffrées) | 0 |
+
+Baisse du kilométrage total prévu en S3 : 41,2 % par rapport à S2, compétition comprise ; le volume hors compétition tombe à 6,81 km. Les deux premières semaines sont volontairement stables après substitution, puis l'affûtage réduit fortement la charge.
+
+- S1 : sortie longue lundi 30 novembre réalisée ; séance S60 + 5 km jeudi 3 décembre midi si récupération suffisante ; EF 30 min samedi 5 décembre. Renforcement allégé ou reporté si jambes fatiguées, sans le cumuler avec une séance dure.
+- S2 : EF 40 min lundi 7 décembre, EF 30 min mercredi 9 si un créneau est disponible, séance test vendredi 11 décembre (8 jours avant compétition). Si seuls lundi et vendredi sont possibles, garder le footing 40 min et la séance test, ne pas rattraper le footing court. Alternative si mercredi est le meilleur créneau pour la séance longue de qualité : test mercredi et EF vendredi. Renforcement léger en début de semaine si bien toléré.
+- S3 : EF 25 min lundi 14, EF + lignes droites mercredi 16 ou jeudi 17, compétition samedi 19. Pas d'ajout de renforcement jambes ni de fractionné long pendant l'affûtage.
+- Après la course : récupération et activité selon la disponibilité et la fatigue pendant les vacances ; reprise du cycle 10 km à compter du 3 janvier, à adapter aux séances réellement effectuées. Ne pas rattraper le volume du plan initial.
+
+Les séances de fractionné restent à adapter si douleur, fatigue résiduelle ou difficulté excessive. Ne pas accélérer ou prolonger la séance dans le seul but de faire monter la FC. Les dates précises hors sortie réalisée et compétition sont des suggestions d'organisation, pas des dates imposées par Campus Coach.
