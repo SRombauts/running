@@ -5,6 +5,8 @@ event: "Novemb’Run"
 distance_km: 5
 distance_source: announced_event_distance
 distance_verified: false
+reference_distance_km: 4.70
+reference_distance_source: runner_reported_cross_participant_gps_consensus
 duration_seconds: 1367
 time_source: official_chip
 gps_distance_km: 4.72
@@ -21,7 +23,7 @@ elevation_source: Strava
 
 ## Résultat officiel
 
-- Format annoncé : 5 km à Paris ; **distance réelle non vérifiée**.
+- Format annoncé : 5 km à Paris ; **distance de référence pour l'entraînement : 4,70 km**, retenue le 3 décembre 2026 à partir de la convergence des relevés GPS des participants ; parcours non mesuré officiellement dans les sources disponibles.
 - Temps officiel à la puce : **22 min 47 s**.
 - Temps pistolet : **23 min 35 s**.
 - Classement général : **95e**.
@@ -57,8 +59,8 @@ elevation_source: Strava
 - Objectif personnel avant la course : **moins de 25 minutes** sur l'épreuve annoncée de 5 km, avec départ proche de 5'00"/km puis accélération progressive (plan du 21 novembre). Objectif atteint sur le chrono officiel.
 - Comparaison des **temps officiels** : **26'00" à la Foulée Suresnoise (3 octobre)** → **22'47" à la Novemb’Run**, soit 3 min 13 s plus rapide. Cette comparaison ne valide pas la distance exacte de la seconde course.
 - Les portions Strava montrent une **accélération progressive** (negative split), cohérente avec la stratégie envisagée, tandis que la fréquence cardiaque augmente fortement en fin d'effort.
-- **Distance réelle vraisemblablement inférieure à 5 km :** le coureur rapporte avoir vérifié dans son groupe Strava que plusieurs participants ont enregistré **entre 4,66 et 4,75 km**, les distances les plus courtes du groupe étant selon lui relevées par des montres Garmin. La concordance de plusieurs enregistrements renforce l'hypothèse d'un parcours trop court, sans constituer un mesurage officiel indépendant. La marque Garmin n'établit pas à elle seule une précision supérieure. **4,70 km est retenu comme hypothèse de travail, et non comme maximum démontré** puisque certains GPS indiquent jusqu'à 4,75 km. Ne pas assimiler sans réserve 22'47" à un chrono certifié sur 5 000 m.
-- **Projection conditionnelle sur 5 km pour une distance réelle supposée de 4,70 km :** le chrono puce de 22'47" donne **24'14"** par extrapolation proportionnelle à allure moyenne constante ; en ajoutant **300 m à 4'30"/km**, cela donne **24'08"**. Référence d'entraînement indicative **autour de 24'10"**, pas un temps officiel ni une estimation de distance vérifiée. Ces 300 m représenteraient 1 min 21 s à 4'30"/km : la minute de réserve clairement ressentie ne garantit pas mathématiquement 1 min 21 s. Si la distance réelle est différente, la projection change.
+- **Distance réelle vraisemblablement inférieure à 5 km :** le coureur rapporte avoir vérifié dans son groupe Strava que plusieurs participants ont enregistré **entre 4,66 et 4,75 km**, les distances les plus courtes du groupe étant selon lui relevées par des montres Garmin. La concordance de plusieurs enregistrements renforce l'hypothèse d'un parcours trop court, sans constituer un mesurage officiel indépendant. La marque Garmin n'établit pas à elle seule une précision supérieure. **Précision du 3 décembre 2026 :** le coureur rapporte que les participants consultés sur Strava ont enregistré environ 4,65–4,75 km, avec une concentration autour de 4,70 km pour les montres Garmin. Il décide de retenir **4,70 km comme distance de référence pour tous les calculs de performance et d'entraînement**, et non 5 km. Le chrono officiel et le relevé individuel de 4,72 km restent inchangés. Cette estimation n'est pas un mesurage certifié.
+- **Projection sur 5 km à partir de la distance de référence de 4,70 km :** le chrono puce de 22'47" donne **24'14"** par extrapolation proportionnelle à allure moyenne constante ; en ajoutant **300 m à 4'30"/km**, cela donne **24'08"**. Référence d'entraînement indicative **autour de 24'10"**, pas un temps officiel ni une estimation de distance vérifiée. Ces 300 m représenteraient 1 min 21 s à 4'30"/km : la minute de réserve clairement ressentie ne garantit pas mathématiquement 1 min 21 s. Avec le modèle de Riegel (exposant 1,06), l'équivalent 5 km est 24'20". Les équivalences sur 60 min sont d'environ 5'06"/km (Daniels–Gilbert, VDOT 39,6) et 5'07"/km (Riegel). Ce sont des estimations fondées sur la performance du 22 novembre, non des seuils mesurés.
 
 ## Ressenti du coureur (déclaré après la course)
 
@@ -69,4 +71,4 @@ elevation_source: Strava
 
 ## Provenance
 
-Capture du résultat du chronométreur et captures des statistiques Strava partagées par le coureur le 22 novembre 2026. Le chrono à la puce et le classement sont issus de la première ; distance, métriques physiologiques et temps intermédiaires viennent de Strava. Le même jour, le coureur a rapporté une vérification des distances de plusieurs participants dans son groupe Strava (4,66–4,75 km) ; **échantillon et traces individuelles non fournis**. Aucun mesurage indépendant du parcours n'est disponible.
+Capture du résultat du chronométreur et captures des statistiques Strava partagées par le coureur le 22 novembre 2026. Le chrono à la puce et le classement sont issus de la première ; distance, métriques physiologiques et temps intermédiaires viennent de Strava. Le même jour, le coureur a rapporté une vérification des distances de plusieurs participants dans son groupe Strava (4,66–4,75 km) ; **échantillon et traces individuelles non fournis**. Le 3 décembre, le coureur a précisé la plage d'environ 4,65–4,75 km et la concentration à 4,70 km des relevés Garmin, et validé 4,70 km comme référence de calcul. Aucun mesurage indépendant du parcours n'est disponible.

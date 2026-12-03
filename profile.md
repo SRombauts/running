@@ -159,12 +159,13 @@ Utiliser **198 bpm pour les réglages provisoires des applications**.
 - Environ 41 m D+ selon Strava.
 - Premier 5 km couru seul avec objectif de chrono.
 - Départ prudent par rapport au potentiel réel.
-- Record personnel de référence sur 5 km jusqu'à la Novemb’Run du 22 novembre 2026, dont la distance réelle reste à confirmer.
+- Record personnel de référence sur 5 km ; la Novemb’Run du 22 novembre 2026 est retenue comme une performance sur 4,70 km estimés, et non comme un nouveau chrono sur 5 km.
 
 22 novembre 2026 — Novemb’Run (épreuve annoncée de 5 km) :
 - Temps officiel à la puce : **22'47"** ; 95e au général, 2e/11 en Masters 2 hommes.
 - Strava : **4,72 km en 22'48"**, FC moyenne/maximale 172/196 bpm, 23 m D+.
-- **Distance du parcours non vérifiée** : écart de 280 m (5,6 %) entre les 5 km annoncés et le GPS ; impossible d'en attribuer la cause avec ces seules données.
+- **Distance de référence retenue : 4,70 km** (décision du 3 décembre 2026). Selon le coureur, les relevés des participants sur Strava convergent vers 4,65–4,75 km, avec une concentration autour de 4,70 km pour les montres Garmin. Utiliser 4,70 km, et non 5 km, dans les calculs de performance ; conserver séparément la distance annoncée et les 4,72 km du GPS individuel. Pas de mesurage certifié disponible.
+- Sur cette base : allure moyenne 4'51"/km, équivalent 5 km Riegel (1,06) 24'20", VDOT Daniels–Gilbert 39,6 et équivalent 60 min d'environ 5'06"–5'07"/km selon les deux modèles. Estimations correspondant à la performance du 22 novembre, pas des seuils mesurés.
 - Objectif personnel de moins de 25 min atteint sur le chronométrage officiel ; [fiche de course](data/races/2026/2026-11-22-novembrun-5k.md).
 
 29 novembre 2026 — Cross du Figaro (épreuve annoncée de 5 km, Saint-Cloud) :

@@ -22,7 +22,7 @@ Le plan 5 km Campus Coach couvre uniquement les **7–20 décembre (deux semaine
 ## Objectifs et repères
 
 - Objectif personnel principal : **moins de 24 min (4'48"/km)** ; repère de stratégie discuté : 23'40" (4'44"/km).
-- **Cible affichée par Campus Coach : 22'45" (4'33"/km)** ; le résumé affiche 22 min, le détail 22'45". C'est une cible de l'application, pas une performance acquise. Le 22'47" officiel de la Novemb’Run est à interpréter avec la distance GPS de 4,72 km et la distance réelle non confirmée.
+- **Cible affichée par Campus Coach : 22'45" (4'33"/km)** ; le résumé affiche 22 min, le détail 22'45". C'est une cible de l'application, pas une performance acquise. Le 22'47" officiel de la Novemb’Run est à interpréter sur la distance de référence de **4,70 km**, retenue le 3 décembre à partir de la convergence GPS des participants (GPS individuel : 4,72 km). Équivalent 5 km selon Riegel (1,06) : 24'20" ; ne pas assimiler ce résultat à un 5 km officiel.
 - Objectif secondaire : observer en fin de course une FC très élevée et éventuellement un plateau malgré l'accélération, et tenter de reproduire ou dépasser les 198 bpm de référence avec la ceinture HRM 200. La FC ne doit pas être un objectif à forcer au détriment de la performance ou de la sécurité ; un plateau ou son absence ne démontre pas à lui seul l'effort maximal.
 - EF : **6'18"–6'48"/km** dans les captures du nouveau plan ; rester sous 75 % de FCmax selon Campus Coach (148,5 bpm avec la FCmax de travail de 198), et adapter à la forme du jour.
 - Seuil 60 (S60) : **4'53"/km** ; allure 5 km : **4'33"/km** ; récupération lente sans allure chiffrée.
