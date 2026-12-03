@@ -89,7 +89,8 @@ un programme ou d'interpréter une nouvelle séance.
 - Signaler les contradictions entre sources.
 - Privilégier les temps officiels pour les compétitions,
   tout en conservant les mesures GPS séparément.
-- Tenir compte des limites du capteur cardiaque optique.
+- Pour les activités sportives, retenir par défaut la ceinture thoracique Garmin HRM 200 comme source de la FC, quel que soit l'appareil d'enregistrement ou l'application (règle confirmée le 3 décembre 2026), sauf indication contraire du coureur ou donnée explicite contradictoire. Distinguer cette provenance déclarée d'une vérification technique du capteur. Conserver les exceptions historiques documentées et ne pas appliquer cette règle aux mesures quotidiennes ou de repos.
+- Tenir compte des limites du capteur cardiaque optique lorsqu'il est effectivement utilisé.
 - Ne pas présenter la FCmax, la VMA, la VO2max ou les
   zones cardiaques estimées comme des mesures certaines.
 

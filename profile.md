@@ -7,7 +7,7 @@ Dernière mise à jour : 2026-12-01
 - Montre actuelle : **Garmin Venu 4, 41 mm, coloris noir Slate**, reçue le **27 novembre 2026** (déclaration du coureur).
 - Ancien bracelet : **Google Fitbit Inspire 3** avec mesure optique de la fréquence cardiaque au poignet ; conserver cette provenance pour les mesures historiques.
 - Ceinture thoracique cardio : **Garmin HRM 200**, utilisée notamment pour le test de 1 500 m du 16 octobre 2026.
-- **Règle de mesure confirmée par le coureur (21 octobre 2026) : lorsqu'une activité est enregistrée avec Strava, la fréquence cardiaque est toujours mesurée avec la ceinture Garmin HRM 200**, et non avec le capteur optique de la Fitbit. Pour les activités enregistrées avec Fitbit, conserver la provenance propre à leur fiche.
+- **Règle de mesure confirmée et généralisée le 3 décembre 2026 : le coureur utilise systématiquement la ceinture thoracique Garmin HRM 200 pour ses activités sportives, sauf indication contraire de sa part**, quel que soit l'appareil d'enregistrement (dont la Garmin Venu 4) ou l'application (Garmin Connect, Strava, Campus Coach). Retenir cette provenance déclarée par défaut, sans exiger une confirmation pour chaque séance ; conserver les exceptions historiques documentées, notamment les anciennes activités Fitbit, ainsi que toute donnée explicite contradictoire. Cette règle ne concerne pas les mesures quotidiennes ou de repos. Elle étend la règle initiale du 21 octobre 2026, alors formulée pour les activités Strava.
 
 ### Matériel de renforcement et poste de travail
 

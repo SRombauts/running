@@ -13,7 +13,7 @@ elevation_gain_m: 41
 cadence_avg_spm: 162
 cadence_max_spm: 178
 recording_device: "Garmin (Venu 4 présumée)"
-heart_rate_sensor: "Garmin HRM 200 probable selon la règle du profil ; non confirmé pour cette activité Garmin synchronisée"
+heart_rate_sensor: "Garmin HRM 200 (ceinture thoracique ; règle systématique confirmée par le coureur le 3 décembre 2026)"
 source: "deux captures Campus Coach, quatre captures Strava, deux captures Garmin Connect et ressenti communiqués le 3 décembre 2026"
 ---
 
@@ -108,4 +108,4 @@ Les distances individuelles sont arrondies au centième de km ; leur somme (9,53
 
 ## Provenance et limites
 
-Deux captures Campus Coach, quatre captures Strava (résumé, tours kilométriques et allure, FC, cadence) et deux captures Garmin Connect (intervalles détaillés), avec ressenti déclaré le 3 décembre. Import Garmin identifiable ; capteur cardio exact non confirmé sur ces captures. Pas de fichier FIT, de FC ou de dénivelé par intervalle, ni de données d'allure ajustée à la pente.
+Deux captures Campus Coach, quatre captures Strava (résumé, tours kilométriques et allure, FC, cadence) et deux captures Garmin Connect (intervalles détaillés), avec ressenti déclaré le 3 décembre. Import Garmin identifiable ; fréquence cardiaque attribuée à la ceinture thoracique Garmin HRM 200 selon la règle systématique confirmée par le coureur le 3 décembre 2026 (pas de vérification technique indépendante du capteur sur les captures). Pas de fichier FIT, de FC ou de dénivelé par intervalle, ni de données d'allure ajustée à la pente.
