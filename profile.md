@@ -230,6 +230,8 @@ avec une seule sortie de 15 minutes, puis reprise.
 
 ### Courses prévues
 
+**Priorité confirmée le 3 décembre 2026 : le 5 km FFA « Viens battre ton RP » du 19 décembre est l'unique objectif de préparation jusqu'à la course.** Ne pas intégrer d'objectifs spécifiques 10 km aux recommandations ou aux ajustements de charge avant le 3 janvier 2027, date prévue de début du nouveau cycle 10 km. Les deux inscriptions de février et mars sont maintenues ; entre le 19 décembre et le 3 janvier, privilégier la récupération et les activités selon la disponibilité.
+
 - **19 décembre 2026 — Viens battre ton RP (bois de Vincennes, Paris)**
   - **Inscription confirmée le 15 novembre 2026**.
   - Départ souhaité entre **10 h et 11 h**, horaire exact non confirmé.

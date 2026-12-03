@@ -17,6 +17,8 @@ source: screenshots_shared_2026-12-01
 
 Le coureur a reconfiguré Campus Coach : le 5 km du 19 décembre devient l'objectif principal, et non une compétition secondaire. Les objectifs 10 km du 7 février et du 7 mars 2027 restent prévus ; leur préparation dans l'application est désormais programmée à partir du **3 janvier 2027**, après la période de vacances et de ski. Le contenu de ce nouveau cycle 10 km n'est pas encore communiqué.
 
+**Priorité confirmée le 3 décembre 2026 : préparer exclusivement le 5 km FFA « Viens battre ton RP » à Vincennes le 19 décembre.** Les deux 10 km restent inscrits au calendrier, mais ne doivent plus orienter les séances, les allures, le volume ni les recommandations de préparation avant le 3 janvier 2027. Après le 5 km, privilégier la récupération et une activité adaptée à la disponibilité, sans anticiper le cycle 10 km.
+
 Le plan 5 km Campus Coach couvre uniquement les **7–20 décembre (deux semaines)** ; l'application ne réadapte pas la semaine en cours (30 novembre–6 décembre), toujours affichée comme semaine 1 sur 10 de l'ancien plan. Le coureur décide donc de remplacer manuellement son fractionné « Force + allure 10 km » de cette semaine par une copie de « S60 + allure 5 km » de la semaine suivante. Il envisage éventuellement de renforcer la deuxième séance spécifique selon le retour de la première, sans modification arrêtée à ce jour. L'[ancien plan 10 km](2026-11-30-campus-coach-10km.md) reste une référence historique, et non un programme à cumuler avec celui-ci.
 
 ## Objectifs et repères
