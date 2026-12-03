@@ -97,6 +97,17 @@ Utiliser **198 bpm pour les réglages provisoires des applications**.
 - Les allures faciles varient selon la fatigue,
   la température et le relief.
 
+### Allures de travail Campus Coach (3 décembre 2026)
+
+Le coureur décide de retenir les estimations du [plan actif 5 km](plans/2026-12-01-campus-coach-5km-rp.md) comme base de travail prioritaire pour la préparation du 19 décembre :
+
+| Repère | Allure | Vitesse approximative |
+|---|---:|---:|
+| Seuil 60 (S60) | **4'53"/km** | 12,29 km/h |
+| Allure spécifique 5 km | **4'33"/km** | 13,19 km/h |
+
+L'allure 5 km correspond à une cible de **22'45"**. Ces valeurs sont des estimations Campus Coach à confronter aux séances et à la compétition, et non des seuils mesurés ou un chrono garanti. Ne pas les réduire a priori au profit d'estimations plus conservatrices issues de performances antérieures ; les modèles Daniels et Riegel restent des comparaisons historiques. Réévaluer selon les nouvelles données, le ressenti et la récupération. Le choix de l'allure de départ en compétition reste à affiner.
+
 ### VMA
 
 - **VMA de travail retenue : 14,3 km/h**, soit environ **4'12"/km à 100 % VMA** ; estimation à ajuster selon les séances, pas une valeur mesurée directement.

@@ -28,6 +28,7 @@ Le plan 5 km Campus Coach couvre uniquement les **7–20 décembre (deux semaine
 - Objectif secondaire : observer en fin de course une FC très élevée et éventuellement un plateau malgré l'accélération, et tenter de reproduire ou dépasser les 198 bpm de référence avec la ceinture HRM 200. La FC ne doit pas être un objectif à forcer au détriment de la performance ou de la sécurité ; un plateau ou son absence ne démontre pas à lui seul l'effort maximal.
 - EF : **6'18"–6'48"/km** dans les captures du nouveau plan ; rester sous 75 % de FCmax selon Campus Coach (148,5 bpm avec la FCmax de travail de 198), et adapter à la forme du jour.
 - Seuil 60 (S60) : **4'53"/km** ; allure 5 km : **4'33"/km** ; récupération lente sans allure chiffrée.
+- **Décision du coureur du 3 décembre : retenir ces deux allures Campus Coach comme références de travail prioritaires**, sans les minorer préventivement sur la seule base des chronos historiques ou des modèles Daniels/Riegel. Les confronter aux séances et à la récupération effective ; il ne s'agit pas de valeurs physiologiques mesurées ni d'une garantie de chrono. L'objectif personnel antérieur et les estimations historiques restent documentés, sans servir de plafond.
 
 ## Semaine de transition — 30 novembre au 6 décembre (S1)
 

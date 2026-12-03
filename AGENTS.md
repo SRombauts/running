@@ -104,6 +104,7 @@ un programme ou d'interpréter une nouvelle séance.
 - Évaluer les progrès sur plusieurs séances, pas sur
   une seule mesure.
 - Utiliser l'allure, la FC et le ressenti conjointement.
+- Prendre les allures Campus Coach du plan actif, reprises dans le profil, comme références de travail prioritaires. Ne pas les minorer systématiquement par prudence ni les remplacer par des extrapolations de chronos passés (Daniels, Riegel) sans éléments concrets. Utiliser les séances, le ressenti, la FC et les conditions de course pour les confronter aux capacités réelles ; conserver les estimations concurrentes comme points de comparaison, non comme plafonds. Adapter la charge à la récupération et ne pas forcer une allure en cas de douleur ou d'effort excessif.
 - Ne pas imposer une cible cardiaque théorique si les
   sensations et les données réelles la contredisent.
 
