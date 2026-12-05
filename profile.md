@@ -1,6 +1,6 @@
 # Profil running
 
-Dernière mise à jour : 2026-12-01
+Dernière mise à jour : 2026-12-05
 
 ## Équipement
 
@@ -141,6 +141,34 @@ L'allure 5 km correspond à une cible de **22'45"**. Ces valeurs sont des estima
   soutenu en descente et une fatigue supérieure à l'objectif.
 
 ## Historique et références
+
+### Débuts en course à pied — avril à juin 2026
+
+Historique reconstitué à partir des déclarations du coureur et des échanges
+d'entraînement de l'époque ; il ne s'agit pas d'une série complète de
+séances enregistrées.
+
+- **Fin avril 2026 (date de début approximative, déclarée le 5 décembre)** :
+  alternance de fractions courues de 1 min ou 1 min 30 et de 1 min de
+  récupération. Une première séance d'évaluation rapportée comportait
+  11 × (1 min de course + 1 min de marche), suivies d'une longue marche ;
+  jambes lourdes le lendemain, sans douleur. La date exacte de cette
+  séance n'est pas établie.
+- **Au 12 mai 2026** : avait déjà atteint 4 × 5 min de course avec
+  2 min de récupération, séance répétée sans difficulté particulière.
+  Après environ 10 jours d'arrêt de la course, avec beaucoup de marche,
+  envisageait une reprise en 3 × 7 min puis 2 × 10 min (séances
+  envisagées, réalisation non confirmée).
+- **Au 5 juin 2026** : trois séances par semaine ; progression en course
+  continue de 25 à 26, 27 puis 30 min, avec échauffement de 10 min et
+  retour au calme. Allure moyenne rapportée : environ 6'45"–6'50"/km.
+- **Au 29 juin 2026** : rythme hebdomadaire stabilisé avant la canicule
+  à trois séances de 30, 30 et 40 min. Arrêt de la course d'environ
+  10 jours, puis reprise de 30 min évoquée comme possible.
+
+Les dates de mai et juin sont celles des échanges, et non nécessairement
+celles des séances. Distances, fréquences cardiaques et dates individuelles
+des premières sorties non documentées.
 
 ### Tests de demi-Cooper
 
