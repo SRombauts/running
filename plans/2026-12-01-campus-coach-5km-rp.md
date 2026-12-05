@@ -99,14 +99,31 @@ Volume théorique : **11,81 km**, dont 5 km de compétition ; **45 min d'entraî
 Baisse du kilométrage total prévu en S3 : 41,2 % par rapport à S2, compétition comprise ; le volume hors compétition tombe à 6,81 km. Les deux premières semaines sont volontairement stables après substitution, puis l'affûtage réduit fortement la charge.
 
 - S1 : sortie longue lundi 30 novembre réalisée ; séance Force + allure 10 km réalisée jeudi 3 décembre à la place de S60 + 5 km ; EF 30 min réalisée samedi 5 décembre. Renforcement allégé ou reporté si jambes fatiguées, sans le cumuler avec une séance dure.
-- **Organisation S2 validée le 5 décembre** : lundi 7 décembre, sortie facile (format à choisir selon récupération) ; vendredi 11 décembre, séance clé S60 + allure 5 km de 57 min avec la cible corrigée à 4'41"/km ; pas de footing le dimanche 13 décembre, ni de rattrapage. Renforcement léger en début de semaine uniquement si bien toléré. Le volume de base adapté (EF 40 min + séance test) est estimé à environ 15,5 km et 97 min ; l'estimation initiale de 9,41 km pour la séance test reste indicative après correction de l'allure.
+- **Organisation S2 validée le 5 décembre** : lundi 7 décembre, progressive run nominal de 7 km modulable selon récupération (voir ci-dessous) ; vendredi 11 décembre, séance clé S60 + allure 5 km de 57 min avec la cible corrigée à 4'41"/km ; pas de footing le dimanche 13 décembre, ni de rattrapage. Renforcement léger en début de semaine uniquement si bien toléré. Le volume de base adapté (EF 40 min + séance test) est estimé à environ 15,5 km et 97 min ; l'estimation initiale de 9,41 km pour la séance test reste indicative après correction de l'allure.
 - **Organisation S3 validée le 5 décembre** : EF 25 min lundi 14, activation légère 15–20 min vendredi 18 (3 × 15 s dynamiques facultatives selon les sensations), compétition samedi 19. Pas d'ajout de renforcement jambes ni de fractionné long pendant l'affûtage.
 - Après la course : récupération et activité selon la disponibilité et la fatigue pendant les vacances ; reprise du cycle 10 km à compter du 3 janvier, à adapter aux séances réellement effectuées. Ne pas rattraper le volume du plan initial.
 
-### Alternatives proposées pour le lundi 7 décembre (choix non arrêté)
+### Lundi 7 décembre — progressive run modulable (préférence validée le 5 décembre)
 
-- Priorité : préserver la séance clé du vendredi. Si récupération musculaire suffisante, EF prolongée à 45–50 min (6'18"–6'48"/km). Si jambes encore lourdes, conserver 40 min faciles ou réduire selon ressenti.
-- Variante progressive complète de 8 km proposée le 5 décembre : 2 km d'échauffement à 6'41" puis 6'21"/km ; 5 km à 6'01", 5'41", 5'21", 5'01", 4'41"/km ; 1 km de retour au calme à 6'41"/km. Durée théorique 46'28", bloc progressif 26'45". À réserver à une récupération musculaire complète, sans forcer le dernier km ; cette variante ajoute une seconde stimulation de qualité dans la semaine.
-- Variante intermédiaire : mêmes six premiers kilomètres, puis retour au calme à 6'41"/km (7 km, 41'47"), ou terminer le bloc au km 5 à 5'21"/km et faire le retour au calme. Adapter les allures au relief et au ressenti, et rester en EF si fatigue ou douleur.
+Séance nominale : 7 km, 41'47" théoriques. Les deux premiers kilomètres sont en EF ; les kilomètres 3 à 6 constituent la progression, et non un échauffement intégral en EF.
 
-Les séances de fractionné restent à adapter si douleur, fatigue résiduelle ou difficulté excessive. Ne pas accélérer ou prolonger la séance dans le seul but de faire monter la FC. Les dates adaptées sont des choix d'organisation du coureur et non des dates imposées par Campus Coach. Les alternatives pour le lundi ne constituent pas une séance réalisée ni un choix définitif.
+| Km | Allure cible | Rôle |
+|---:|---|---|
+| 1 | 6'41"/km | Échauffement EF |
+| 2 | 6'21"/km | Échauffement EF |
+| 3 | 6'01"/km | Endurance active |
+| 4 | 5'41"/km | Progression |
+| 5 | 5'21"/km | Effort modéré |
+| 6 | 5'01"/km | Proche du S60 (4'53"/km), sans l'atteindre |
+
+Au terme du km 6 (35'06" théoriques), choisir selon les sensations :
+
+- **A — nominale** : 1 km de retour au calme à 6'41"/km ou plus lent si nécessaire. Total 7 km, 41'47".
+- **B — familiarisation courte** : 30 à 60 s à l'allure cible 5 km de 4'41"/km, puis 1 km de retour au calme. Total environ 7,11 à 7,21 km, 42'17" à 42'47". Option si la fatigue est normale et l'accélération reste fluide, sans douleur ni effort excessif. Elle sert à retrouver les sensations de l'allure, non à valider un chrono sur 5 km.
+- **C — test de forme et de motivation** : si les sensations sont excellentes et la récupération musculaire complète, 1 km à 4'41"/km puis 1 km de retour au calme. Total 8 km, 46'28". Aucun impératif de tenir l'allure en cas de difficulté ; ce kilomètre n'est pas un test de performance maximale.
+
+Priorité : préserver la séance clé du vendredi 11 décembre. Décision réévaluée dès l'échauffement puis au fil de la progression, selon la fatigue musculaire et le relief du parcours. Si jambes encore lourdes, rester en EF (40 min ou moins selon ressenti) ; EF prolongée à 45–50 min possible si récupération suffisante et préférence pour l'endurance. En cas de retour de la douleur à la cuisse, ne pas accélérer et réduire ou interrompre la séance. Ne pas chercher à compenser le footing supprimé du dimanche par une intensité excessive.
+
+La variante nominale porte le volume de course de S2 à environ 16,4 km et 98'47" (en conservant l'estimation indicative de 9,41 km et 57 min pour vendredi). Le choix de la variante finale se fera en courant ; aucune séance n'est encore réalisée.
+
+Les séances de fractionné restent à adapter si douleur, fatigue résiduelle ou difficulté excessive. Ne pas accélérer ou prolonger la séance dans le seul but de faire monter la FC. Les dates adaptées sont des choix d'organisation du coureur et non des dates imposées par Campus Coach. La variante nominale du lundi est validée comme préférence, sous réserve de récupération ; la variante effectivement réalisée sera documentée après la séance.
