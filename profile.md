@@ -97,16 +97,16 @@ Utiliser **198 bpm pour les réglages provisoires des applications**.
 - Les allures faciles varient selon la fatigue,
   la température et le relief.
 
-### Allures de travail Campus Coach (3 décembre 2026)
+### Allures de travail Campus Coach (3 décembre 2026, correction du 5 décembre)
 
 Le coureur décide de retenir les estimations du [plan actif 5 km](plans/2026-12-01-campus-coach-5km-rp.md) comme base de travail prioritaire pour la préparation du 19 décembre :
 
 | Repère | Allure | Vitesse approximative |
 |---|---:|---:|
 | Seuil 60 (S60) | **4'53"/km** | 12,29 km/h |
-| Allure spécifique 5 km | **4'33"/km** | 13,19 km/h |
+| Allure spécifique 5 km | **4'41"/km** | 12,81 km/h |
 
-L'allure 5 km correspond à une cible de **22'45"**. Ces valeurs sont des estimations Campus Coach à confronter aux séances et à la compétition, et non des seuils mesurés ou un chrono garanti. Ne pas les réduire a priori au profit d'estimations plus conservatrices issues de performances antérieures ; les modèles Daniels et Riegel restent des comparaisons historiques. Réévaluer selon les nouvelles données, le ressenti et la récupération. Le choix de l'allure de départ en compétition reste à affiner.
+L'allure 5 km corrigée par le coureur le 5 décembre (4'41"/km) correspond à **23'25"** sur 5 km. Elle remplace la référence de travail antérieure de 4'33"/km (22'45"), consignée à partir des captures du 1er décembre ; pas de nouvelle capture permettant de vérifier indépendamment cette correction. Ces valeurs sont des estimations Campus Coach à confronter aux séances et à la compétition, et non des seuils mesurés ou un chrono garanti. Ne pas les réduire a priori au profit d'estimations plus conservatrices issues de performances antérieures ; les modèles Daniels et Riegel restent des comparaisons historiques. Réévaluer selon les nouvelles données, le ressenti et la récupération. Le choix de l'allure de départ en compétition reste à affiner.
 
 ### VMA
 
@@ -297,7 +297,7 @@ avec une seule sortie de 15 minutes, puis reprise.
   - **Rendez-vous / retrait du dossard : chapiteau, Plaine des Jeux du Polygone, route de la Pyramide, 75012 Paris**, à proximité de l'anneau Raymond-Poulidor (source : [page officielle FFA](https://www.athle.fr/contenu/championnats-de-france-du-5-km-2027-paris/7183)).
   - Accès conseillé : bus 112 ou 201, arrêt Plaine de la Faluère (~100 m) ; métro 1, Château de Vincennes (~1,5 km). Vérifier les éventuelles précisions envoyées par e-mail avant la course.
   - Épreuve gratuite, chronométrée par puce, avec départ libre entre 9 h et 12 h.
-  - **Objectif principal au 1er décembre : moins de 24 min**, stratégie de travail discutée à 23'40" ; cible Campus Coach affichée : 22'45" (4'33"/km), non validée par une course de distance confirmée.
+  - **Objectif principal au 1er décembre : moins de 24 min**, stratégie de travail discutée à 23'40" ; cible de travail Campus Coach corrigée le 5 décembre : 4'41"/km (équivalent 23'25"), non validée par une course de distance confirmée ; cible précédemment consignée à partir des captures : 22'45" (4'33"/km).
   - Objectif physiologique secondaire : observer une FC très élevée en fin de course et tenter de reproduire ou dépasser les 198 bpm avec la ceinture HRM 200, sans forcer une valeur cardiaque au détriment de la performance ou de la sécurité.
   - [Plan actif Campus Coach 5 km](plans/2026-12-01-campus-coach-5km-rp.md) : transition adaptée du 30 novembre au 6 décembre, puis deux semaines de préparation spécifique et d'affûtage (7–20 décembre). Le nouveau cycle 10 km est programmé à partir du 3 janvier 2027 ; inscriptions de février et mars inchangées. L'[ancien plan 10 km](plans/2026-11-30-campus-coach-10km.md) est conservé à titre historique.
 

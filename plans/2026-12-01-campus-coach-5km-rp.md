@@ -24,10 +24,10 @@ Le plan 5 km Campus Coach couvre uniquement les **7–20 décembre (deux semaine
 ## Objectifs et repères
 
 - Objectif personnel principal : **moins de 24 min (4'48"/km)** ; repère de stratégie discuté : 23'40" (4'44"/km).
-- **Cible affichée par Campus Coach : 22'45" (4'33"/km)** ; le résumé affiche 22 min, le détail 22'45". C'est une cible de l'application, pas une performance acquise. Le 22'47" officiel de la Novemb’Run est à interpréter sur la distance de référence de **4,70 km**, retenue le 3 décembre à partir de la convergence GPS des participants (GPS individuel : 4,72 km). Équivalent 5 km selon Riegel (1,06) : 24'20" ; ne pas assimiler ce résultat à un 5 km officiel.
+- **Allure cible de travail Campus Coach corrigée le 5 décembre par le coureur : 4'41"/km (équivalent 23'25" sur 5 km)**. Les captures du 1er décembre avaient été transcrites comme 22'45" (4'33"/km ; résumé 22 min). La correction déclarée remplace cette référence pour les séances à venir ; pas de nouvelle capture pour la vérifier indépendamment, ni de performance acquise. Le 22'47" officiel de la Novemb’Run est à interpréter sur la distance de référence de **4,70 km**, retenue le 3 décembre à partir de la convergence GPS des participants (GPS individuel : 4,72 km). Équivalent 5 km selon Riegel (1,06) : 24'20" ; ne pas assimiler ce résultat à un 5 km officiel.
 - Objectif secondaire : observer en fin de course une FC très élevée et éventuellement un plateau malgré l'accélération, et tenter de reproduire ou dépasser les 198 bpm de référence avec la ceinture HRM 200. La FC ne doit pas être un objectif à forcer au détriment de la performance ou de la sécurité ; un plateau ou son absence ne démontre pas à lui seul l'effort maximal.
 - EF : **6'18"–6'48"/km** dans les captures du nouveau plan ; rester sous 75 % de FCmax selon Campus Coach (148,5 bpm avec la FCmax de travail de 198), et adapter à la forme du jour.
-- Seuil 60 (S60) : **4'53"/km** ; allure 5 km : **4'33"/km** ; récupération lente sans allure chiffrée.
+- Seuil 60 (S60) : **4'53"/km** ; allure 5 km : **4'41"/km** (correction déclarée le 5 décembre) ; récupération lente sans allure chiffrée.
 - **Décision du coureur du 3 décembre : retenir ces deux allures Campus Coach comme références de travail prioritaires**, sans les minorer préventivement sur la seule base des chronos historiques ou des modèles Daniels/Riegel. Les confronter aux séances et à la récupération effective ; il ne s'agit pas de valeurs physiologiques mesurées ni d'une garantie de chrono. L'objectif personnel antérieur et les estimations historiques restent documentés, sans servir de plafond.
 
 ## Semaine de transition — 30 novembre au 6 décembre (S1)
@@ -51,7 +51,7 @@ Sans matériel ; deux blocs enchaînant les exercices sans pause. Bloc 1 : 3 sé
 
 ### Fractionné de remplacement envisagé — S60 + allure 5 km (non réalisé en S1)
 
-Identique à la séance 3 de la S2 ci-dessous : 20 min EF ; 3 × (4 min à 4'53"/km + 1'30" lent) ; 2'30" lent supplémentaires ; 8 min à 4'33"/km ; 10 min EF. Total 57 min, dont 12 min S60 et 8 min allure 5 km. Ce remplacement est décidé par le coureur, pas par l'application.
+Scénario initial historique, avant la correction d'allure du 5 décembre (non réalisé) : 20 min EF ; 3 × (4 min à 4'53"/km + 1'30" lent) ; 2'30" lent supplémentaires ; 8 min à 4'33"/km ; 10 min EF. Total 57 min, dont 12 min S60 et 8 min allure 5 km. Ce remplacement est décidé par le coureur, pas par l'application.
 
 ## Semaine 2 — 7 au 13 décembre (semaine 1/2 du nouveau plan)
 
@@ -73,7 +73,7 @@ Sans matériel. **Bloc 1, 2 séries** : flexion de genou, déplacements latérau
 1. 20 min EF à 6'18"–6'48"/km.
 2. 3 × (4 min à 4'53"/km + 1'30" de footing lent).
 3. 2'30" de footing lent supplémentaire, soit 4 min de récupération après la dernière fraction S60 en comptant sa récupération propre.
-4. 8 min continues à 4'33"/km (environ 1,76 km), après pré-fatigue S60.
+4. 8 min continues à 4'41"/km (environ 1,71 km), après pré-fatigue S60 ; allure corrigée le 5 décembre, contre 4'33"/km dans la transcription initiale.
 5. 10 min EF à 6'18"–6'48"/km.
 
 Total exact : 57 min = 30 min EF + 7 min de récupération lente + 12 min S60 + 8 min spécifique. La séance est une évaluation de la tolérance à l'allure 5 km sous pré-fatigue, pas un test de 5 km maximal. Répéter la séance à l'identique offre une comparaison utile ; un durcissement reste une possibilité évoquée par le coureur, pas une prescription confirmée.
@@ -84,11 +84,11 @@ Total exact : 57 min = 30 min EF + 7 min de récupération lente + 12 min S60 + 
 |---|---:|---:|---:|---|
 | 1. EF | 25 min | 3,82 km | 1/5 | 25 min à 6'18"–6'48"/km |
 | 2. EF + lignes droites | 20 min | 2,99 km | 1/5 | 15 min EF ; 3 × (15 s rapide + 45 s lent) ; 2 min EF |
-| 3. Compétition 5 km — 19 décembre | 22 min affichées ; 22'45" au détail | 5 km | 5/5 | Cible Campus Coach 4'33"/km |
+| 3. Compétition 5 km — 19 décembre | 23'25" à l'allure corrigée | 5 km | 5/5 | Cible de travail Campus Coach 4'41"/km |
 
-Volume théorique : **11,81 km**, dont 5 km de compétition ; **45 min d'entraînement hors course**, puis 22'45" si la cible de l'application est atteinte (total 67'45"). Échauffement et retour au calme de la compétition non détaillés : ne pas les considérer inclus dans cette estimation. Aucune séance de renforcement ni de fractionné long prévue. Lignes droites facultatives en cas de fatigue importante ; vitesse exacte non précisée. Le conseil de course privilégie un début rapide mais maîtrisé, puis l'acceptation progressive de l'inconfort.
+Volume théorique : **11,81 km**, dont 5 km de compétition ; **45 min d'entraînement hors course**, puis 23'25" à l'allure corrigée (total 68'25"). Échauffement et retour au calme de la compétition non détaillés : ne pas les considérer inclus dans cette estimation. Aucune séance de renforcement ni de fractionné long prévue. Lignes droites facultatives en cas de fatigue importante ; vitesse exacte non précisée. Le conseil de course privilégie un début rapide mais maîtrisé, puis l'acceptation progressive de l'inconfort.
 
-## Synthèse et organisation proposée (non validée)
+## Synthèse théorique initiale et organisation adaptée
 
 | Semaine | Distance théorique | Temps de course | S60 | Allure 5 km hors compétition | Renforcement |
 |---|---:|---:|---:|---:|---:|
@@ -99,8 +99,14 @@ Volume théorique : **11,81 km**, dont 5 km de compétition ; **45 min d'entraî
 Baisse du kilométrage total prévu en S3 : 41,2 % par rapport à S2, compétition comprise ; le volume hors compétition tombe à 6,81 km. Les deux premières semaines sont volontairement stables après substitution, puis l'affûtage réduit fortement la charge.
 
 - S1 : sortie longue lundi 30 novembre réalisée ; séance Force + allure 10 km réalisée jeudi 3 décembre à la place de S60 + 5 km ; EF 30 min réalisée samedi 5 décembre. Renforcement allégé ou reporté si jambes fatiguées, sans le cumuler avec une séance dure.
-- S2 : EF 40 min lundi 7 décembre, EF 30 min mercredi 9 si un créneau est disponible, séance test vendredi 11 décembre (8 jours avant compétition). Si seuls lundi et vendredi sont possibles, garder le footing 40 min et la séance test, ne pas rattraper le footing court. Alternative si mercredi est le meilleur créneau pour la séance longue de qualité : test mercredi et EF vendredi. Renforcement léger en début de semaine si bien toléré.
-- S3 : EF 25 min lundi 14, EF + lignes droites mercredi 16 ou jeudi 17, compétition samedi 19. Pas d'ajout de renforcement jambes ni de fractionné long pendant l'affûtage.
+- **Organisation S2 validée le 5 décembre** : lundi 7 décembre, sortie facile (format à choisir selon récupération) ; vendredi 11 décembre, séance clé S60 + allure 5 km de 57 min avec la cible corrigée à 4'41"/km ; pas de footing le dimanche 13 décembre, ni de rattrapage. Renforcement léger en début de semaine uniquement si bien toléré. Le volume de base adapté (EF 40 min + séance test) est estimé à environ 15,5 km et 97 min ; l'estimation initiale de 9,41 km pour la séance test reste indicative après correction de l'allure.
+- **Organisation S3 validée le 5 décembre** : EF 25 min lundi 14, activation légère 15–20 min vendredi 18 (3 × 15 s dynamiques facultatives selon les sensations), compétition samedi 19. Pas d'ajout de renforcement jambes ni de fractionné long pendant l'affûtage.
 - Après la course : récupération et activité selon la disponibilité et la fatigue pendant les vacances ; reprise du cycle 10 km à compter du 3 janvier, à adapter aux séances réellement effectuées. Ne pas rattraper le volume du plan initial.
 
-Les séances de fractionné restent à adapter si douleur, fatigue résiduelle ou difficulté excessive. Ne pas accélérer ou prolonger la séance dans le seul but de faire monter la FC. Les dates précises hors sortie réalisée et compétition sont des suggestions d'organisation, pas des dates imposées par Campus Coach.
+### Alternatives proposées pour le lundi 7 décembre (choix non arrêté)
+
+- Priorité : préserver la séance clé du vendredi. Si récupération musculaire suffisante, EF prolongée à 45–50 min (6'18"–6'48"/km). Si jambes encore lourdes, conserver 40 min faciles ou réduire selon ressenti.
+- Variante progressive complète de 8 km proposée le 5 décembre : 2 km d'échauffement à 6'41" puis 6'21"/km ; 5 km à 6'01", 5'41", 5'21", 5'01", 4'41"/km ; 1 km de retour au calme à 6'41"/km. Durée théorique 46'28", bloc progressif 26'45". À réserver à une récupération musculaire complète, sans forcer le dernier km ; cette variante ajoute une seconde stimulation de qualité dans la semaine.
+- Variante intermédiaire : mêmes six premiers kilomètres, puis retour au calme à 6'41"/km (7 km, 41'47"), ou terminer le bloc au km 5 à 5'21"/km et faire le retour au calme. Adapter les allures au relief et au ressenti, et rester en EF si fatigue ou douleur.
+
+Les séances de fractionné restent à adapter si douleur, fatigue résiduelle ou difficulté excessive. Ne pas accélérer ou prolonger la séance dans le seul but de faire monter la FC. Les dates adaptées sont des choix d'organisation du coureur et non des dates imposées par Campus Coach. Les alternatives pour le lundi ne constituent pas une séance réalisée ni un choix définitif.
