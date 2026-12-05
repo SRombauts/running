@@ -50,7 +50,7 @@ status: completed
 - Le **test de 1 500 m** prévu par Campus Coach demeure **à réaliser**. Objectif exploratoire autour de 7'10" ; tempo moyen environ **1'55" par tour de 400 m**, nettement plus lent que les quatre répétitions.
 - Pour étalonner l'allure : utiliser un chronomètre et les lignes de la piste plutôt que l'allure GPS instantanée.
 - La FC montant jusqu'à environ 180 bpm après la fin des fractions est compatible avec la cinétique retardée de la FC et/ou l'affichage lissé ; ne pas l'interpréter comme un pic mesuré au même instant que la vitesse ni comme un test de FCmax.
-- La séance est plus intense que la familiarisation initialement envisagée. Compte tenu du footing de **plus de 35 minutes en EF le dimanche 11 octobre** (durée rapportée seulement), préférer le **jeudi 15 octobre** au mardi 13 pour le test maximal, sous réserve de récupération et d'absence de gêne au genou.
+- La séance est plus intense que la familiarisation initialement envisagée. Compte tenu du [footing de plus de 35 minutes en EF le dimanche 11 octobre](2026-10-11-easy.md), préférer le **jeudi 15 octobre** au mardi 13 pour le test maximal, sous réserve de récupération et d'absence de gêne au genou.
 - Genou droit : suivre les symptômes pendant les heures/jours après la séance conformément au [suivi du 9 octobre](../../health/2026-10-09-right-knee.md).
 
 ## Provenance

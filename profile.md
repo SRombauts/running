@@ -344,7 +344,7 @@ Accès à la piste du stade Pablo Picasso de Nanterre avec badge personnel **du 
 
 - Inscription à **Campus Coach** pour accompagner et structurer les entraînements.
 - Première séance demandée : **test maximal sur piste de 1 500 m**, à allure progressive, avec échauffement préalable.
-- **Dimanche 11 octobre :** footing d'EF de plus de 35 minutes, durée exacte et autres métriques non documentées dans cette note.
+- **Dimanche 11 octobre :** [footing d'EF à André-Malraux](data/runs/2026/2026-10-11-easy.md), 5,55 km en 36'17", à 6'32"/km et 130 bpm de moyenne.
 - **Lundi 12 octobre midi :** première séance sur la piste réalisée : quatre segments Strava d'environ 0,42 km en 1'27", 1'33", 1'34" et 1'43" ; allures nettement trop rapides par rapport à l'objectif. FC montant autour de 180 bpm peu après chaque fraction selon le coureur (sangle abdominale), à distinguer des FC moyennes par segment.
 - **Jeudi 15 octobre au matin :** jambes encore lourdes et courbatures légères ressenties principalement aux cuisses trois jours après les 4 × 400 m ; sensations comparables aux suites du demi-Cooper du 21 septembre et du 5 km du 3 octobre. Test non effectué au moment du compte rendu.
 - **Situation au 15 octobre (historique, avant le test) :** meilleure fenêtre au stade envisagée vendredi 16 octobre midi ; alternative envisagée au parc André-Malraux. **Test effectivement réalisé le vendredi 16 octobre** (résultat ci-dessous).
