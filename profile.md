@@ -205,6 +205,12 @@ L'allure 5 km correspond à une cible de **22'45"**. Ces valeurs sont des estima
   environ 40–45 minutes.
 - Plus longue sortie récente : 60 minutes.
 
+### Parcours habituels (précision du 5 décembre 2026)
+
+- **Parc André-Malraux** : parcours de course habituel, presque toujours le même circuit en boucles d'un peu plus de 1 km, avec un relief modéré et cyclique. Le profil d'altitude de la sortie du 5 décembre illustre ces ondulations répétées.
+- **Mont Valérien** : parcours occasionnel, beaucoup plus utilisé au début de la pratique, avec un dénivelé nettement plus prononcé.
+- Pour comparer les entraînements, tenir compte de cette forte constance du parcours habituel : le D+ cumulé dépend notamment du nombre de tours et ne suffit pas à caractériser la difficulté du relief. Privilégier les portions ou tours comparables, en distinguant l'échauffement, la durée, l'allure, la FC et le ressenti. Ne pas attribuer automatiquement un parcours précis à une séance historique lorsque celui-ci n'est pas documenté ; traiter les sorties au Mont Valérien séparément lorsqu'elles sont identifiées.
+
 **Organisation envisagée au 7 novembre 2026 (non encore stabilisée)** :
 - Répartir trois séances entre **mercredi, vendredi et dimanche**, pour éviter de devoir concentrer les entraînements sur deux jours disponibles seulement.
 - **Mercredi** : créneau possible de **30–40 min à midi**, ou **60 min et davantage le matin**.
