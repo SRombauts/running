@@ -32,6 +32,8 @@ Ces durées et allures sont **prescrites**, non des relevés détaillés des fra
 
 ## Mesures Strava
 
+Départ de l'enregistrement à 7 h 17, sur un parcours passant par le parc André-Malraux.
+
 | Indicateur | Valeur |
 |---|---:|
 | Distance | **7,96 km** |
@@ -46,11 +48,26 @@ Ces durées et allures sont **prescrites**, non des relevés détaillés des fra
 | Cadence maximale | **192 pas/min** |
 | Dépense énergétique estimée par Strava | **601 kcal** |
 
-- Graphique d'allure : alternances effort/récupération visibles ; sur les fractions rapides de fin de séance, certaines **allures instantanées affichées approchent 4'00"/km**, plus rapides que les 4'41"/km prescrits. Ce sont des approximations lues sur la courbe, **pas des allures moyennes de fraction vérifiées**.
+- Graphique d'allure : alternances effort/récupération visibles ; sur les fractions rapides de fin de séance, le curseur affiche **3'42"/km à 6,11 km**, plus rapide que les 4'41"/km prescrits. C'est une lecture ponctuelle de la courbe, distincte de l'allure moyenne de la fraction.
 - Graphique de FC : montée pendant les efforts successifs et pic à **187 bpm** (environ 94 % de la FCmax *de travail* de 198 bpm, qui n'est pas une FCmax physiologique mesurée).
 - Le badge Strava « deuxième meilleur temps sur 5 km » est un **classement automatique sur segment d'activité**, et non un temps officiel en compétition.
 - **Périmètre de l'enregistrement corrigé par le coureur :** les **46'49"** correspondent uniquement à la portion enregistrée dans Strava. Une partie de l'échauffement **et quelques minutes de retour au calme n'ont pas été enregistrées**. La durée réelle de l'entraînement est donc supérieure, mais non quantifiée. Cette différence ne démontre **ni un raccourcissement de séance ni l'omission d'une fraction** ; le détail effectif des répétitions reste non documenté.
 - Capteur cardio : **Garmin HRM 200**, selon la règle d'enregistrement Strava confirmée dans le [profil](../../../profile.md).
+
+### Temps intermédiaires GPS
+
+| Portion | Allure affichée | FC moyenne (bpm) | Élévation nette affichée (m) |
+|---|---:|---:|---:|
+| 1er km | 6'35"/km | 123 | −13 |
+| 2e km | 5'38"/km | 140 | 0 |
+| 3e km | 5'19"/km | 149 | 0 |
+| 4e km | 5'23"/km | 150 | 0 |
+| 5e km | 5'41"/km | 145 | +1 |
+| 6e km | 4'56"/km | 164 | +1 |
+| 7e km | 5'11"/km | 170 | +3 |
+| Dernière portion (affichée « 0,9 km ») | 7'24"/km | 140 | +12 |
+
+Ces découpages GPS peuvent mêler effort et récupération sur un même kilomètre. La dernière portion est transcrite telle qu'affichée dans les intermédiaires, tandis que le résumé affiche 7,96 km au total.
 
 ## Contexte et ressenti déclaré
 
@@ -68,4 +85,4 @@ La séance de qualité a été **réalisée**, mais **Strava n'enregistre pas l'
 
 ## Provenance
 
-Quatre captures Strava (résumé, graphique d'allure, FC, cadence et altitude) et témoignage du coureur communiqués le **27 octobre 2026**, complétés par la précision ultérieure que l'enregistrement n'inclut pas tout l'échauffement ni quelques minutes de retour au calme. Aucun export brut ni tableau de tours/fractions fourni.
+Quatre captures Strava (résumé, graphique d'allure, FC, cadence et altitude) et témoignage du coureur communiqués le **27 octobre 2026**, complétés par la précision ultérieure que l'enregistrement n'inclut pas tout l'échauffement ni quelques minutes de retour au calme. Les captures complémentaires du 5 décembre 2026 documentent les intermédiaires GPS et les graphiques. Aucun export brut ni relevé chronométré de chaque répétition.
