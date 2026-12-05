@@ -144,21 +144,34 @@ L'allure 5 km correspond à une cible de **22'45"**. Ces valeurs sont des estima
 
 ### Débuts en course à pied — avril à juin 2026
 
-Historique reconstitué à partir des déclarations du coureur et des échanges
-d'entraînement de l'époque ; il ne s'agit pas d'une série complète de
-séances enregistrées.
+Historique reconstitué à partir des échanges contemporains et des
+déclarations rétrospectives du coureur du 5 décembre 2026.
 
-- **Fin avril 2026 (date de début approximative, déclarée le 5 décembre)** :
-  alternance de fractions courues de 1 min ou 1 min 30 et de 1 min de
-  récupération. Une première séance d'évaluation rapportée comportait
-  11 × (1 min de course + 1 min de marche), suivies d'une longue marche ;
-  jambes lourdes le lendemain, sans douleur. La date exacte de cette
-  séance n'est pas établie.
-- **Au 12 mai 2026** : avait déjà atteint 4 × 5 min de course avec
-  2 min de récupération, séance répétée sans difficulté particulière.
-  Après environ 10 jours d'arrêt de la course, avec beaucoup de marche,
-  envisageait une reprise en 3 × 7 min puis 2 × 10 min (séances
-  envisagées, réalisation non confirmée).
+- **18 avril 2026** : [première séance d'évaluation documentée](data/runs/2026/2026-04-18-run-walk.md),
+  11 × (1 min de course + 1 min de marche). Le souvenir initial d'un
+  début fin avril est précisé par cet échange daté du 18 avril.
+  Le coureur se souvient également de fractions de 1 min 30 avec
+  1 min de récupération, sans date ni nombre de répétitions connus.
+- **20 avril 2026** : programme progressif proposé, dont le suivi est
+  confirmé rétrospectivement par le coureur le 5 décembre 2026.
+  Les dates individuelles des séances ne sont pas connues.
+
+| Étape | Course | Récupération entre fractions |
+|---|---|---|
+| 1 | 8 × 2 min | 1 min |
+| 2 | 6 × 3 min | 1 min 30 |
+| 3 | 5 × 4 min | 1 min 30 |
+| 4 | 4 × 5 min | 2 min |
+| 5 | 3 × 7 min | 2 min |
+| 6 | 2 × 10 min | 2 min |
+| 7 | 20 min continues | — |
+| 8 | 25 min continues ou 2 × 12 min | Variante exacte non confirmée |
+| 9 | 30 min continues | — |
+
+- **Au 12 mai 2026** : reprise à 4 × 5 min de course avec 2 min
+  de récupération après environ 10 jours d'arrêt de la course, avec
+  beaucoup de marche. Ce jalon est attesté par un échange de l'époque ;
+  les étapes suivantes sont confirmées rétrospectivement par le coureur.
 - **Au 5 juin 2026** : trois séances par semaine ; progression en course
   continue de 25 à 26, 27 puis 30 min, avec échauffement de 10 min et
   retour au calme. Allure moyenne rapportée : environ 6'45"–6'50"/km.
@@ -168,7 +181,7 @@ séances enregistrées.
 
 Les dates de mai et juin sont celles des échanges, et non nécessairement
 celles des séances. Distances, fréquences cardiaques et dates individuelles
-des premières sorties non documentées.
+des premières sorties non documentées, à l'exception de la date du 18 avril.
 
 ### Tests de demi-Cooper
 
