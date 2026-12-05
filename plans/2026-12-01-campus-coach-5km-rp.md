@@ -35,13 +35,15 @@ Le plan 5 km Campus Coach couvre uniquement les **7–20 décembre (deux semaine
 | Séance | Durée | Distance | Difficulté | Statut / programme |
 |---|---:|---:|---:|---|
 | 1. Renforcement (clé) | 15 min | — | 3/5 | Ancienne prescription maintenue, détail ci-dessous |
-| 2. EF | 30 min | 4,58 km | 1/5 | Prévue ; 6'18"–6'48"/km |
+| 2. EF | 30 min | 4,58 km | 1/5 | **Réalisée le 5 décembre** ; 6'18"–6'48"/km prescrits |
 | 3. S60 + allure 5 km | 57 min | 9,41 km | 5/5 | **Adaptation initialement décidée, non réalisée** ; le 3 décembre, le coureur a finalement effectué Force + allure 10 km (voir suivi ci-dessous) |
 | 4. Sortie longue (clé) | 40 min | 6,11 km | 1/5 | **Réalisée le 30 novembre** ; voir ci-dessous |
 
 Volume théorique adapté : **127 min de course, 20,10 km**, plus 15 min de renforcement. Distances estimées de l'application. L'aperçu Campus Coach indique une activité terminée, 39 min et 6,1 km. La [fiche de la sortie du 30 novembre](../data/runs/2026/2026-11-30-long.md) donne 6,13 km en 39'57" de déplacement, 40'02" écoulées, FC moyenne/max. 132/146 bpm (HRM 200), 23 m D+. En remplaçant l'estimation de cette sortie par la mesure réelle, le total projeté est de **20,12 km**, et le temps de course restant prescrit est de 87 min (57 + 30). Ne pas ajouter une seconde sortie longue.
 
 **Suivi au 3 décembre :** le [fractionné Force + allure 10 km](../data/runs/2026/2026-12-03-intervals.md) de l'ancien plan a finalement été réalisé à la place du fractionné S60 + allure 5 km envisagé : 9,54 km, 56'20" de déplacement, 145/170 bpm de FC moyenne/max. Le coureur signale des allures difficiles à tenir précisément en raison du relief, des jambes lourdes le soir, mais pas de douleur aux genoux, de gêne aux hanches ni de douleur aiguë aux fessiers. Avec la sortie du 30 novembre, le volume de course documenté est de **15,67 km et 1 h 36'17" de déplacement** ; si l'EF de 30 min est réalisée pour les 4,58 km estimés, le total projeté est de 20,25 km. Ne pas rattraper la séance de remplacement non effectuée. Les chiffres théoriques ci-dessus et dans la synthèse conservent le scénario initial.
+
+**Suivi au 5 décembre :** le [footing EF de récupération](../data/runs/2026/2026-12-05-easy.md) clôt les trois sorties de course de la semaine : 4,65 km en 30'31", 6'33"/km, 126/139 bpm (ceinture HRM 200), 15 m D+. Jambes encore bien lourdes à J+2 du fractionné, mais aucune douleur pendant le footing (douleurs légères à la cuisse droite à J+1). Total réel documenté : **20,32 km et 2 h 06'48" de déplacement**, soit 0,22 km de plus et 12 s de moins que le scénario théorique adapté (20,10 km, 127 min). Le statut du renforcement n'est pas modifié ici. Priorité à la récupération musculaire avant la semaine spécifique du 7 décembre ; pas de rattrapage ni de durcissement anticipé de la séance test.
 
 ### Renforcement S1 (prescription initiale)
 
@@ -96,7 +98,7 @@ Volume théorique : **11,81 km**, dont 5 km de compétition ; **45 min d'entraî
 
 Baisse du kilométrage total prévu en S3 : 41,2 % par rapport à S2, compétition comprise ; le volume hors compétition tombe à 6,81 km. Les deux premières semaines sont volontairement stables après substitution, puis l'affûtage réduit fortement la charge.
 
-- S1 : sortie longue lundi 30 novembre réalisée ; séance Force + allure 10 km réalisée jeudi 3 décembre à la place de S60 + 5 km ; EF 30 min samedi 5 décembre si récupération suffisante. Renforcement allégé ou reporté si jambes fatiguées, sans le cumuler avec une séance dure.
+- S1 : sortie longue lundi 30 novembre réalisée ; séance Force + allure 10 km réalisée jeudi 3 décembre à la place de S60 + 5 km ; EF 30 min réalisée samedi 5 décembre. Renforcement allégé ou reporté si jambes fatiguées, sans le cumuler avec une séance dure.
 - S2 : EF 40 min lundi 7 décembre, EF 30 min mercredi 9 si un créneau est disponible, séance test vendredi 11 décembre (8 jours avant compétition). Si seuls lundi et vendredi sont possibles, garder le footing 40 min et la séance test, ne pas rattraper le footing court. Alternative si mercredi est le meilleur créneau pour la séance longue de qualité : test mercredi et EF vendredi. Renforcement léger en début de semaine si bien toléré.
 - S3 : EF 25 min lundi 14, EF + lignes droites mercredi 16 ou jeudi 17, compétition samedi 19. Pas d'ajout de renforcement jambes ni de fractionné long pendant l'affûtage.
 - Après la course : récupération et activité selon la disponibilité et la fatigue pendant les vacances ; reprise du cycle 10 km à compter du 3 janvier, à adapter aux séances réellement effectuées. Ne pas rattraper le volume du plan initial.
