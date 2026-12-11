@@ -5,7 +5,7 @@ status: completed
 workout: "Campus Coach — S60 + allure 5 km, séance test"
 distance_km: 10.36
 moving_duration_seconds: 3682
-garmin_total_duration_seconds: 3692
+garmin_total_duration_seconds: 3691.5
 avg_pace: "5:55/km"
 avg_hr_bpm: 143
 max_hr_bpm_displayed: 191
@@ -22,8 +22,8 @@ source: "captures Garmin Connect et Strava, ressenti déclaré le 11 décembre 2
 - Séance clé à J−8 du 5 km du 19 décembre, selon le [plan actif](../../../plans/2026-12-01-campus-coach-5km-rp.md).
 - Prescription : 20 min EF ; 3 × (4 min à 4'53"/km + 1'30" lent) ; 2'30" lent supplémentaires ; 8 min à 4'41"/km ; 10 min EF. Total 57 min, distance indicative 9,41 km.
 - Départ à 13 h 14, parcours au parc André-Malraux et alentours. Garmin affiche 8 °C.
-- Trois fractions S60 et un bloc spécifique de 8 min visibles sur le graphique ; le coureur ajoute volontairement une forte accélération après le bloc spécifique. Durées et allures moyennes exactes de chaque fraction non disponibles (onglet Intervalles non fourni) ; la troisième fraction semble plus courte sur le graphique.
-- Total réel : 0,95 km de plus que l'estimation et 4'32" de plus que la durée prescrite selon Garmin.
+- Les tours Garmin confirment deux fractions S60 de 4 min et une troisième de 3'19,3", toutes légèrement plus lentes que la cible, puis 8 min à 4'32"/km. Le coureur ajoute volontairement une forte accélération après le bloc spécifique ; elle figure dans les sous-tours de récupération.
+- Total réel : 0,95 km de plus que l'estimation et 4'31,5" de plus que la durée prescrite selon Garmin.
 
 ## Mesures
 
@@ -31,7 +31,7 @@ source: "captures Garmin Connect et Strava, ressenti déclaré le 11 décembre 2
 |---|---:|
 | Distance GPS | **10,36 km** |
 | Durée de déplacement Strava | **1 h 01'22"** |
-| Temps total Garmin | **1 h 01'32"** |
+| Temps total Garmin | **1 h 01'31,5"** (arrondi à 1 h 01'32" dans le résumé) |
 | Allure moyenne Strava / Garmin | **5'55" / 5'56"/km** |
 | Meilleure allure affichée Garmin | **3'23"/km** (valeur ponctuelle, pas une moyenne de sprint) |
 | FC moyenne / maximale affichée | **143 / 191 bpm** |
@@ -42,6 +42,37 @@ source: "captures Garmin Connect et Strava, ressenti déclaré le 11 décembre 2
 
 Strava signale un meilleur effort estimé sur 10 km et Garmin une sortie la plus longue, sans chrono précis de meilleur effort 10 km fourni. Ne pas traiter ce résultat comme un chrono officiel.
 
+## Tours détaillés Garmin Connect
+
+| Étape | Durée | Distance (km) | Allure moyenne affichée |
+|---|---:|---:|---:|
+| Échauffement | 20'00" | 3,03 | 6'36"/km |
+| S60 1 | 4'00" | 0,78 | 5'07"/km |
+| Repos | 1'30" | 0,22 | 6'50"/km |
+| S60 2 | 4'00" | 0,80 | 4'59"/km |
+| Repos | 1'30" | 0,20 | 7'28"/km |
+| S60 3 | 3'19,3" | 0,65 | 5'07"/km |
+| Repos | 1'30" | 0,19 | 8'04"/km |
+| Repos supplémentaire | 2'30" | 0,34 | 7'24"/km |
+| Spécifique 5 km | 8'00" | 1,76 | 4'32"/km |
+| Récupération (incluant l'accélération) | 15'12,1" | 2,39 | 6'21"/km |
+| **Total Garmin** | **1 h 01'31,5"** | **10,36** | **5'56"/km** |
+
+Détail des sous-tours de la dernière étape, déjà inclus dans le total :
+
+| Sous-tour | Durée | Distance (km) | Allure moyenne affichée |
+|---|---:|---:|---:|
+| 1 | 15,5 s | 0,06 | 4'24"/km |
+| 2 | 1'40,5" | 0,44 | 3'46"/km |
+| 3 | 1'35,5" | 0,17 | 9'32"/km |
+| 4 | 6'28,4" | 0,98 | 6'36"/km |
+| 5 | 5'12,2" | 0,74 | 7'02"/km |
+
+Les distances et durées individuelles sont arrondies ; la somme des durées des étapes diffère de 0,1 s du total affiché. Les allures sont celles affichées par Garmin, non recalculées depuis les distances arrondies.
+
+- S60 : 11'19,3" au lieu de 12 min, 2,23 km, allure moyenne approximative 5'05"/km. Les fractions sont 6 à 14 s/km plus lentes que la cible et la troisième est raccourcie de 40,7 s ; cause non précisée.
+- Spécifique : 8 min à 4'32"/km, soit 9 s/km plus rapide que la cible de 4'41"/km. Le premier sous-tour de récupération (15,5 s à 4'24"/km) et le suivant (1'40,5" à 3'46"/km) prolongent le bloc rapide : environ 2,26 km en 9'56" à 4'24"/km de moyenne (calcul sur distances arrondies).
+
 ## Lecture qualitative des courbes Garmin
 
 | Phase | FC approximative observée |
@@ -51,7 +82,7 @@ Strava signale un meilleur effort estimé sur 10 km et Garmin une sortie la plus
 | Bloc spécifique de 8 min, après montée initiale | environ 165–175 bpm |
 | Accélération supplémentaire | maximum affiché de 191 bpm |
 
-La courbe d'allure suit globalement les cibles du programme ; le bloc spécifique paraît souvent légèrement plus rapide que la cible. Le maximum cardiaque survient après ce bloc, lors de l'accélération ajoutée. Aucune moyenne par fraction n'est calculable de manière fiable à partir des seules courbes.
+Les tours confirment un bloc spécifique plus rapide que la cible, malgré une pré-fatigue S60 moindre que prévue. Le maximum cardiaque survient après ce bloc, lors de l'accélération ajoutée. Les FC moyennes exactes par fraction ne sont pas fournies.
 
 ## Ressenti déclaré
 
@@ -61,11 +92,11 @@ La courbe d'allure suit globalement les cibles du programme ; le bloc spécifiqu
 
 ## Lecture prudente et affûtage
 
-- Avec la FCmax de travail de 198 bpm, FC moyenne à 72,2 % et maximum affiché à 96,5 %. Le bloc spécifique paraît maîtrisé, avec une réserve subjective et une capacité d'accélération finale. Cela conforte l'objectif sub-24 et rend la cible de travail de 23'25" crédible, sans valider une performance continue sur 5 km.
+- Avec la FCmax de travail de 198 bpm, FC moyenne à 72,2 % et maximum affiché à 96,5 %. Le bloc spécifique à 4'32"/km paraît maîtrisé, avec une réserve subjective et une capacité d'accélération finale ; tenir compte de la pré-fatigue S60 réduite par rapport au protocole. Cela conforte l'objectif sub-24 et rend la cible de travail de 23'25" crédible, sans valider une performance continue sur 5 km.
 - Comparaison avec le [3 décembre](2026-12-03-intervals.md) : 9,54 km, 56'20" de déplacement, 145/170 bpm, 41 m D+. Aujourd'hui, distance et durée supérieures, FC moyenne inférieure mais pic bien plus élevé avec l'accélération finale ; structures différentes, donc pas de comparaison directe d'efficacité ni de preuve de progression sur cette seule base.
 - Volume de course documenté de la semaine du 7 au 13 décembre à ce stade : 17,35 km et 1 h 41'28" de déplacement, avec la [sortie du 7 décembre](2026-12-07-active.md). Environ 14,6 % de distance et 20,0 % de durée en moins que les 20,32 km et 2 h 06'48" de la semaine précédente. Pas de rattrapage du footing supprimé.
 - Priorité : récupération et surveillance des genoux. Pas de course en présence de douleur. Footings d'affûtage du 14 et du 18 décembre uniquement si la récupération est suffisante et sans douleur ; pas de nouveau test ni de sprint maximal. Si douleur persistante, croissante ou gonflement, demander un avis médical. Le plan prescrit reste inchangé à ce stade ; son exécution dépendra de l'évolution des symptômes.
 
 ## Provenance et limites
 
-Captures Garmin Connect (résumé, allure, FC, Training Effect et altitude) et Strava (résumé) du 11 décembre, plus ressenti déclaré. Les quatre captures de la sortie du 7 décembre également transmises ne sont pas attribuées à cette séance. Pas d'export FIT, d'onglet Intervalles, de cadence, de durée par zone ou de mesure objective de la fatigue pour cette activité. Provenance cardiaque selon la règle du profil, sans vérification indépendante. Captures non publiées.
+Captures Garmin Connect (résumé, allure, FC, Training Effect, altitude et intervalles détaillés) et Strava (résumé) du 11 décembre, plus ressenti déclaré. Les quatre captures de la sortie du 7 décembre également transmises ne sont pas attribuées à cette séance. Pas d'export FIT, de FC moyenne par intervalle, de cadence, de durée par zone ou de mesure objective de la fatigue pour cette activité. Provenance cardiaque selon la règle du profil, sans vérification indépendante. Captures non publiées.
