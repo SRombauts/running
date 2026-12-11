@@ -105,6 +105,7 @@ un programme ou d'interpréter une nouvelle séance.
   une seule mesure.
 - Utiliser l'allure, la FC et le ressenti conjointement.
 - Prendre les allures Campus Coach du plan actif, reprises dans le profil, comme références de travail prioritaires. Ne pas les minorer systématiquement par prudence ni les remplacer par des extrapolations de chronos passés (Daniels, Riegel) sans éléments concrets. Utiliser les séances, le ressenti, la FC et les conditions de course pour les confronter aux capacités réelles ; conserver les estimations concurrentes comme points de comparaison, non comme plafonds. Adapter la charge à la récupération et ne pas forcer une allure en cas de douleur ou d'effort excessif.
+- Campus Coach adapte ses prescriptions chaque semaine selon les retours de difficulté en fin de séance (déclaration du coureur du 11 décembre 2026). Dater les références du profil et comparer chaque séance à la prescription qui lui est propre, en privilégiant la capture contemporaine ou les étapes de l'entraînement FIT lorsqu'elles sont disponibles. Ne pas remplacer rétroactivement les cibles historiques ni assimiler un changement de prescription à une évolution physiologique. Si la cible exacte manque, signaler cette limite.
 - Ne pas imposer une cible cardiaque théorique si les
   sensations et les données réelles la contredisent.
 

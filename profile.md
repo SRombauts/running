@@ -99,7 +99,7 @@ Utiliser **198 bpm pour les réglages provisoires des applications**.
 
 ### Allures de travail Campus Coach (3 décembre 2026, corrections des 5 et 11 décembre)
 
-Le coureur décide de retenir les estimations du [plan actif 5 km](plans/2026-12-01-campus-coach-5km-rp.md) comme base de travail prioritaire pour la préparation du 19 décembre :
+Le coureur décide de retenir les estimations du [plan actif 5 km](plans/2026-12-01-campus-coach-5km-rp.md) comme base de travail prioritaire pour la préparation du 19 décembre. **Fonctionnement adaptatif précisé le 11 décembre 2026 par le coureur : Campus Coach ajuste les prescriptions chaque semaine selon les retours de fin de séance, notamment la difficulté ressentie (« trop facile » ou « trop difficile »).** Les allures ci-dessous constituent un instantané de la prescription du 11 décembre, non des constantes physiologiques. Conserver les prescriptions datées successives et comparer chaque activité à sa propre cible (capture contemporaine ou étapes FIT si disponibles), sans appliquer rétroactivement les nouvelles allures. Une variation de prescription ne démontre pas à elle seule une variation de forme :
 
 | Repère | Allure | Vitesse approximative |
 |---|---:|---:|
