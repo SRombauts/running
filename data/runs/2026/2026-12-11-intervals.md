@@ -10,9 +10,11 @@ avg_pace: "5:55/km"
 avg_hr_bpm: 143
 max_hr_bpm_displayed: 191
 elevation_gain_m: 54
+cadence_avg_spm: 162
+cadence_max_spm: 180
 recording_device: "Garmin Venu 4"
 heart_rate_sensor: "Garmin HRM 200 (ceinture thoracique ; provenance déclarée par défaut)"
-source: "captures Garmin Connect et Strava, ressenti déclaré le 11 décembre 2026"
+source: "FIT Garmin original, captures Garmin Connect, Strava et Campus Coach, ressenti déclaré le 11 décembre 2026"
 ---
 
 # Fractionnés S60 + allure 5 km — vendredi 11 décembre 2026
@@ -38,6 +40,7 @@ source: "captures Garmin Connect et Strava, ressenti déclaré le 11 décembre 2
 | Dénivelé positif Strava | **54 m** |
 | Altitude min. / max. Garmin | **45 / 76 m** |
 | Énergie estimée | **623 kcal** |
+| Cadence moyenne / maximale (FIT) | **162 / 180 pas/min** |
 | Training Effect Garmin aérobie / anaérobie | **3,8 / 1,5** |
 
 Strava signale un meilleur effort estimé sur 10 km et Garmin une sortie la plus longue, sans chrono précis de meilleur effort 10 km fourni. Ne pas traiter ce résultat comme un chrono officiel.
@@ -73,16 +76,44 @@ Les distances et durées individuelles sont arrondies ; la somme des durées des
 - S60 : 11'19,3" au lieu de 12 min, 2,23 km, allure moyenne approximative 5'05"/km. Les écarts à la cible réelle de 5'02"/km sont respectivement +5, −3 et +5 s/km. La troisième est raccourcie de 40,7 s ; cause non précisée.
 - Spécifique : 8 min à 4'32"/km, soit 9 s/km plus rapide que la cible de 4'41"/km. Le premier sous-tour de récupération (15,5 s à 4'24"/km) et le suivant (1'40,5" à 3'46"/km) prolongent le bloc rapide : environ 2,26 km en 9'56" à 4'24"/km de moyenne (calcul sur distances arrondies).
 
-## Lecture qualitative des courbes Garmin
+## Analyse du FIT original
 
-| Phase | FC approximative observée |
-|---|---:|
-| Échauffement | environ 115–130 bpm |
-| Fractions S60, valeurs hautes | environ 155–163 bpm |
-| Bloc spécifique de 8 min, après montée initiale | environ 165–175 bpm |
-| Accélération supplémentaire | maximum affiché de 191 bpm |
+Le FIT contient 3 693 relevés à 1 Hz, 18 tours et les étapes de l'entraînement avec les plages d'allures prescrites. Les cibles centrales sont cohérentes avec la capture Campus Coach (EF 6'29"–6'59", S60 5'02", 5 km 4'41"). Le fichier donne une distance totale de 10,3608 km et une durée de 3 691,507 s.
 
-Les tours confirment un bloc spécifique plus rapide que la cible, après des fractions S60 proches de l'allure prescrite, avec une durée totale réduite de 40,7 s. Le maximum cardiaque survient après ce bloc, lors de l'accélération ajoutée. Les FC moyennes exactes par fraction ne sont pas fournies.
+| Étape | FC moyenne (bpm) | FC max (bpm) | Cadence moyenne (pas/min) |
+|---|---:|---:|---:|
+| Échauffement | ≈125 | 134 | ≈165 |
+| S60 1 | 151 | 163 | 166 |
+| Repos 1 | 139 | 158 | 160 |
+| S60 2 | 154 | 164 | 168 |
+| Repos 2 | 146 | 162 | 158 |
+| S60 3 | 152 | 158 | 166 |
+| Repos 3 | 138 | 150 | 144 |
+| Repos supplémentaire | 129 | 139 | 158 |
+| Spécifique 5 km | ≈167–168 | 176 | 168 |
+| Transition rapide 15,5 s | 171 | 173 | 166 |
+| Accélération 1'40,5" | 182 | 191 | 174 |
+| Récupération lente 1'35,5" | 155 | 188 | 130 |
+
+FC et cadence des tours issues des champs récapitulatifs FIT. Pour les étapes subdivisées : agrégation pondérée par durée des tours ou calcul des échantillons ; pour le bloc spécifique, 167,2 bpm via les moyennes de tours arrondies et 167,6 bpm via les relevés à 1 Hz. Les deux sous-tours spécifiques sont 1 km en 4'29,842" (165/174 bpm), puis 0,76383 km en 3'30,158" (170/176 bpm). L'accélération couvre précisément 0,44461 km en 100,535 s. Le bloc spécifique prolongé des deux sous-tours rapides couvre 2,26738 km en environ 9'56" (environ 4'23"/km).
+
+### Répartition cardiaque
+
+Calcul à partir des 3 692 échantillons précédant le dernier relevé, soit une approximation de 1 s par échantillon, avec les bornes du profil (FCmax de travail 198 bpm).
+
+| Zone | Bornes (bpm) | Durée approx. | Part |
+|---|---|---:|---:|
+| Z1 | 99–118 | 1'38" | 2,7 % |
+| Z2 | 119–138 | 24'54" | 40,5 % |
+| Z3 | 139–157 | 22'31" | 36,6 % |
+| Z4 | 158–177 | 11'05" | 18,0 % |
+| Z5 | 178–198 | 1'24" | 2,3 % |
+
+### Récupération après l'accélération
+
+Premier pic à 191 bpm à 48'05", encore pendant l'accélération ; FC de 169, 148 et 137 bpm respectivement 30, 60 et 90 s plus tard. Après la fin du sous-tour rapide (environ 48'16", premier relevé entier), FC 186 bpm, puis 160 à +30 s et 143 à +60 s. Récupération en déplacement lent, non standardisée ; ne pas assimiler à un test clinique de récupération cardiaque.
+
+Le bloc spécifique est plus rapide que la cible, avec une FC moyenne d'environ 84–85 % de FCmax et une cadence stable. La pré-fatigue S60 est proche de la prescription en allure, mais raccourcie de 40,7 s. La FC seule ne permet pas de déduire un seuil physiologique ni de garantir un chrono de compétition.
 
 ## Ressenti déclaré
 
@@ -99,4 +130,4 @@ Les tours confirment un bloc spécifique plus rapide que la cible, après des fr
 
 ## Provenance et limites
 
-Captures Garmin Connect (résumé, allure, FC, Training Effect, altitude et intervalles détaillés) et Strava (résumé) du 11 décembre, plus ressenti déclaré et capture Campus Coach de la prescription réelle. Cette dernière confirme 5'02"/km au S60 et 6'29"–6'59"/km en EF, au lieu des références précédemment consignées (4'53" et 6'18"–6'48"). L'allure 5 km de 4'41" est confirmée. Les quatre captures de la sortie du 7 décembre également transmises ne sont pas attribuées à cette séance. Pas d'export FIT, de FC moyenne par intervalle, de cadence, de durée par zone ou de mesure objective de la fatigue pour cette activité. Provenance cardiaque selon la règle du profil, sans vérification indépendante. Captures non publiées.
+Captures Garmin Connect (résumé, allure, FC, Training Effect, altitude et intervalles détaillés) et Strava (résumé) du 11 décembre, plus ressenti déclaré et capture Campus Coach de la prescription réelle. Cette dernière confirme 5'02"/km au S60 et 6'29"–6'59"/km en EF, au lieu des références précédemment consignées (4'53" et 6'18"–6'48"). L'allure 5 km de 4'41" est confirmée. Les quatre captures de la sortie du 7 décembre également transmises ne sont pas attribuées à cette séance. Le FIT original complète les captures et permet de calculer les FC par intervalle, la cadence et la durée approximative par zone. Pas de mesure objective de la fatigue musculaire. Le FIT brut n'est pas publié car il contient notamment des coordonnées GPS et des identifiants d'appareil. Provenance cardiaque selon la règle du profil, sans vérification indépendante. Captures non publiées.
