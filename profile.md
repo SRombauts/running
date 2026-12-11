@@ -97,16 +97,17 @@ Utiliser **198 bpm pour les réglages provisoires des applications**.
 - Les allures faciles varient selon la fatigue,
   la température et le relief.
 
-### Allures de travail Campus Coach (3 décembre 2026, correction du 5 décembre)
+### Allures de travail Campus Coach (3 décembre 2026, corrections des 5 et 11 décembre)
 
 Le coureur décide de retenir les estimations du [plan actif 5 km](plans/2026-12-01-campus-coach-5km-rp.md) comme base de travail prioritaire pour la préparation du 19 décembre :
 
 | Repère | Allure | Vitesse approximative |
 |---|---:|---:|
-| Seuil 60 (S60) | **4'53"/km** | 12,29 km/h |
+| Endurance fondamentale (EF) | **6'29"–6'59"/km** | 8,59–9,25 km/h |
+| Seuil 60 (S60) | **5'02"/km** | 11,92 km/h |
 | Allure spécifique 5 km | **4'41"/km** | 12,81 km/h |
 
-L'allure 5 km corrigée par le coureur le 5 décembre (4'41"/km) correspond à **23'25"** sur 5 km. Elle remplace la référence de travail antérieure de 4'33"/km (22'45"), consignée à partir des captures du 1er décembre ; pas de nouvelle capture permettant de vérifier indépendamment cette correction. Ces valeurs sont des estimations Campus Coach à confronter aux séances et à la compétition, et non des seuils mesurés ou un chrono garanti. Ne pas les réduire a priori au profit d'estimations plus conservatrices issues de performances antérieures ; les modèles Daniels et Riegel restent des comparaisons historiques. Réévaluer selon les nouvelles données, le ressenti et la récupération. Le choix de l'allure de départ en compétition reste à affiner.
+L'allure 5 km corrigée par le coureur le 5 décembre (4'41"/km) correspond à **23'25"** sur 5 km. Elle remplace la référence de travail antérieure de 4'33"/km (22'45"), consignée à partir des captures du 1er décembre ; la capture de la prescription du 11 décembre confirme cette correction, ainsi que l'EF à 6'29"–6'59"/km et le S60 à 5'02"/km (références précédemment consignées : EF 6'18"–6'48"/km et S60 4'53"/km). La date exacte d'une éventuelle modification dans l'application n'est pas connue. Ces valeurs sont des estimations Campus Coach à confronter aux séances et à la compétition, et non des seuils mesurés ou un chrono garanti. Ne pas les réduire a priori au profit d'estimations plus conservatrices issues de performances antérieures ; les modèles Daniels et Riegel restent des comparaisons historiques. Réévaluer selon les nouvelles données, le ressenti et la récupération. Le choix de l'allure de départ en compétition reste à affiner.
 
 ### VMA
 

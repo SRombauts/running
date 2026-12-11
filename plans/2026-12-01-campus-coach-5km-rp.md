@@ -24,10 +24,10 @@ Le plan 5 km Campus Coach couvre uniquement les **7–20 décembre (deux semaine
 ## Objectifs et repères
 
 - Objectif personnel principal : **moins de 24 min (4'48"/km)** ; repère de stratégie discuté : 23'40" (4'44"/km).
-- **Allure cible de travail Campus Coach corrigée le 5 décembre par le coureur : 4'41"/km (équivalent 23'25" sur 5 km)**. Les captures du 1er décembre avaient été transcrites comme 22'45" (4'33"/km ; résumé 22 min). La correction déclarée remplace cette référence pour les séances à venir ; pas de nouvelle capture pour la vérifier indépendamment, ni de performance acquise. Le 22'47" officiel de la Novemb’Run est à interpréter sur la distance de référence de **4,70 km**, retenue le 3 décembre à partir de la convergence GPS des participants (GPS individuel : 4,72 km). Équivalent 5 km selon Riegel (1,06) : 24'20" ; ne pas assimiler ce résultat à un 5 km officiel.
+- **Allure cible de travail Campus Coach corrigée le 5 décembre par le coureur : 4'41"/km (équivalent 23'25" sur 5 km)**. Les captures du 1er décembre avaient été transcrites comme 22'45" (4'33"/km ; résumé 22 min). La correction déclarée remplace cette référence pour les séances à venir ; confirmée par la capture de la séance test communiquée le 11 décembre ; ce n'est pas une performance acquise. Le 22'47" officiel de la Novemb’Run est à interpréter sur la distance de référence de **4,70 km**, retenue le 3 décembre à partir de la convergence GPS des participants (GPS individuel : 4,72 km). Équivalent 5 km selon Riegel (1,06) : 24'20" ; ne pas assimiler ce résultat à un 5 km officiel.
 - Objectif secondaire : observer en fin de course une FC très élevée et éventuellement un plateau malgré l'accélération, et tenter de reproduire ou dépasser les 198 bpm de référence avec la ceinture HRM 200. La FC ne doit pas être un objectif à forcer au détriment de la performance ou de la sécurité ; un plateau ou son absence ne démontre pas à lui seul l'effort maximal.
-- EF : **6'18"–6'48"/km** dans les captures du nouveau plan ; rester sous 75 % de FCmax selon Campus Coach (148,5 bpm avec la FCmax de travail de 198), et adapter à la forme du jour.
-- Seuil 60 (S60) : **4'53"/km** ; allure 5 km : **4'41"/km** (correction déclarée le 5 décembre) ; récupération lente sans allure chiffrée.
+- EF : **6'29"–6'59"/km** selon la prescription de la séance test confirmée par capture le 11 décembre (ancienne référence consignée : 6'18"–6'48"/km). Rester sous 75 % de FCmax selon Campus Coach (148,5 bpm avec la FCmax de travail de 198), et adapter à la forme du jour.
+- Seuil 60 (S60) : **5'02"/km** ; allure 5 km : **4'41"/km** ; récupération lente sans allure chiffrée. Capture de la séance test du 11 décembre : ces valeurs remplacent les références précédentes de 4'53"/km au S60 et confirment 4'41"/km au spécifique. Les prescriptions historiques des autres séances restent conservées faute de nouvelles captures.
 - **Décision du coureur du 3 décembre : retenir ces deux allures Campus Coach comme références de travail prioritaires**, sans les minorer préventivement sur la seule base des chronos historiques ou des modèles Daniels/Riegel. Les confronter aux séances et à la récupération effective ; il ne s'agit pas de valeurs physiologiques mesurées ni d'une garantie de chrono. L'objectif personnel antérieur et les estimations historiques restent documentés, sans servir de plafond.
 
 ## Semaine de transition — 30 novembre au 6 décembre (S1)
@@ -70,11 +70,13 @@ Sans matériel. **Bloc 1, 2 séries** : flexion de genou, déplacements latérau
 
 ### Séance test S60 + allure 5 km (détail)
 
-1. 20 min EF à 6'18"–6'48"/km.
-2. 3 × (4 min à 4'53"/km + 1'30" de footing lent).
+1. 20 min EF à 6'29"–6'59"/km (capture du 11 décembre).
+2. 3 × (4 min à 5'02"/km + 1'30" de footing lent).
 3. 2'30" de footing lent supplémentaire, soit 4 min de récupération après la dernière fraction S60 en comptant sa récupération propre.
 4. 8 min continues à 4'41"/km (environ 1,71 km), après pré-fatigue S60 ; allure corrigée le 5 décembre, contre 4'33"/km dans la transcription initiale.
-5. 10 min EF à 6'18"–6'48"/km.
+5. 10 min EF à 6'29"–6'59"/km.
+
+Prescription confirmée par capture le 11 décembre ; la distance estimée initialement à 9,41 km n'est pas reconfirmée avec ces allures. Voir la [séance réalisée](../data/runs/2026/2026-12-11-intervals.md).
 
 Total exact : 57 min = 30 min EF + 7 min de récupération lente + 12 min S60 + 8 min spécifique. La séance est une évaluation de la tolérance à l'allure 5 km sous pré-fatigue, pas un test de 5 km maximal. Répéter la séance à l'identique offre une comparaison utile ; un durcissement reste une possibilité évoquée par le coureur, pas une prescription confirmée.
 
@@ -114,7 +116,7 @@ Séance nominale : 7 km, 41'47" théoriques. Les deux premiers kilomètres sont 
 | 3 | 6'01"/km | Endurance active |
 | 4 | 5'41"/km | Progression |
 | 5 | 5'21"/km | Effort modéré |
-| 6 | 5'01"/km | Proche du S60 (4'53"/km), sans l'atteindre |
+| 6 | 5'01"/km | Proche du S60 alors retenu (4'53"/km), sans l'atteindre selon la référence du 5 décembre |
 
 Au terme du km 6 (35'06" théoriques), choisir selon les sensations :
 
