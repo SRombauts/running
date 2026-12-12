@@ -120,7 +120,15 @@ Le bloc spécifique est plus rapide que la cible, avec une FC moyenne d'environ 
 - Très bonnes sensations à la fin du bloc de 8 min à allure cible ; le coureur se sentait capable de continuer longtemps à cette vitesse, mais pas de courir beaucoup plus vite de manière soutenue.
 - Forte motivation et sensation d'euphorie ; décision spontanée d'ajouter une grosse accélération pour tester sa capacité à finir vite une course.
 - Évaluation de difficulté transmise à Campus Coach : « facile ».
-- Quelques heures après : réapparition d'une gêne ancienne au genou droit, diffuse, à l'avant sous la rotule, d'intensité inférieure à 1/10, facilement oubliée, notamment après une période prolongée debout. Le coureur associe historiquement cette sensation aux semaines de montée en charge trop importante ; association déclarée, sans diagnostic ni causalité établie. Évolution à J+1 non connue. Souhait de privilégier la récupération durant les sept jours précédant la compétition.
+- Quelques heures après : réapparition d'une gêne ancienne au genou droit, diffuse, à l'avant sous la rotule, d'intensité inférieure à 1/10, facilement oubliée, notamment après une période prolongée debout. Le coureur associe historiquement cette sensation aux semaines de montée en charge trop importante ; association déclarée, sans diagnostic ni causalité établie. Souhait de privilégier la récupération durant les sept jours précédant la compétition.
+
+### Bilan à J+1 — samedi 12 décembre, matin
+
+- Nuit agitée, mais bon score de sommeil et indices de récupération modérés à bons selon les deux montres, d'après le coureur (valeurs numériques non fournies).
+- Gêne au genou droit presque disparue, sensibilité estimée à environ la moitié de celle de la veille au soir.
+- Léger tiraillement à l'arrière de la cuisse droite, sensation familière après les sorties les plus rapides, distinguée par le coureur des courbatures habituelles. Pas de diagnostic établi.
+- Très légères courbatures diffuses aux cuisses et possiblement aux mollets ; jambes un peu lourdes.
+- Prochain jogging envisagé lundi 14 décembre à midi, sous réserve de récupération locale suffisante. Les scores des montres ne permettent pas de conclure à une récupération musculosquelettique complète.
 
 ## Lecture prudente et affûtage
 
