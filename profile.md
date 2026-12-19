@@ -65,12 +65,12 @@ Dernière mise à jour : 2026-12-19
 
 ### FC maximale
 
-- **FCmax estimée à au moins 198 bpm ; FCmax de travail retenue : 198 bpm** (estimation opérationnelle, non mesure physiologique certaine ; valeur maximale réelle possiblement supérieure).
+- **Nouveau maximum observé : 200 bpm le 19 décembre 2026** (course de 5 km, trois relevés au sprint final, HRM 200 identifiée dans le FIT et port confirmé). FCmax de travail proposée : 200 bpm ; valeur physiologique réelle non déterminée.
 - 3 octobre 2026, Foulée Suresnoise 5 km : FC durablement vers 185–190 bpm sur la fin et **pic affiché proche de 200 bpm** au sprint, sur montre Fitbit.
 - 16 octobre 2026, test 1 500 m : **plateau affiché à 198 bpm**, **mesuré avec la ceinture thoracique Garmin HRM 200** . Valeur plus fiable qu’une estimation optique au poignet, sans être une détermination certaine de la FCmax physiologique.
-- Deux observations concordantes autour de 198–200 bpm.
+- Trois observations concordantes autour de 198–200 bpm ; la plus récente confirme un pic de 200 bpm avec une ceinture thoracique.
 
-Utiliser **198 bpm pour les réglages provisoires des applications**.
+Le dernier réglage des applications confirmé est **198 bpm** ; actualisation à **200 bpm** proposée le 19 décembre, modification effective non confirmée.
 
 ### Zones d'entraînement
 
@@ -111,7 +111,7 @@ L'allure 5 km corrigée par le coureur le 5 décembre (4'41"/km) correspond à *
 
 ### VMA
 
-- **VMA de travail retenue : 14,3 km/h**, soit environ **4'12"/km à 100 % VMA** ; estimation à ajuster selon les séances, pas une valeur mesurée directement.
+- **VMA de travail proposée le 19 décembre 2026 : 14,5 km/h (4'08"/km)**, fourchette indicative 14,3–14,7 km/h. Projection Riegel sur 6 min 14,28 km/h, Daniels–Gilbert 14,63 km/h, meilleur 6 min GPS en course 14,17 km/h. Ancienne référence retenue après le test du 16 octobre : 14,3 km/h (4'12"/km). Estimations, pas mesures directes ; ne pas remplacer automatiquement les allures Campus Coach.
 - **Test Campus Coach du 16 octobre 2026 : 1 500 m exactement sur piste en 6'25"**, soit **14,03 km/h de vitesse moyenne réelle**. La vitesse sur 1 500 m ne détermine pas mécaniquement la VMA.
 - Deux anciens demi-Cooper autour de 12 km/h, probablement sous-maximaux : ne pas retenir 12 km/h comme VMA actuelle validée.
 
@@ -212,7 +212,7 @@ des premières sorties non documentées, à l'exception de la date du 18 avril.
 - Environ 41 m D+ selon Strava.
 - Premier 5 km couru seul avec objectif de chrono.
 - Départ prudent par rapport au potentiel réel.
-- Record personnel de référence sur 5 km ; la Novemb’Run du 22 novembre 2026 est retenue comme une performance sur 4,70 km estimés, et non comme un nouveau chrono sur 5 km.
+- Ancien record personnel de référence sur 5 km, battu le 19 décembre ; la Novemb’Run du 22 novembre 2026 est retenue comme une performance sur 4,70 km estimés, et non comme un nouveau chrono sur 5 km.
 
 22 novembre 2026 — Novemb’Run (épreuve annoncée de 5 km) :
 - Temps officiel à la puce : **22'47"** ; 95e au général, 2e/11 en Masters 2 hommes.
@@ -226,6 +226,12 @@ des premières sorties non documentées, à l'exception de la date du 18 avril.
 - Strava : **4,88 km en 34'25"**, allure 7'03"/km, 85 m D+, FC moyenne/maximale 140/168 bpm.
 - Course conviviale sans objectif de performance, par temps très froid et pluvieux, sur terrain boueux et glissant, avec forte affluence.
 - Distance réelle non confirmée ; [fiche de course](data/races/2026/2026-11-29-cross-du-figaro-5k.md).
+
+19 décembre 2026 — Viens battre ton record (5 km, bois de Vincennes) :
+- **Nouveau record personnel officiel : 22'39"**, notification MyDataRun ; allure 4'32"/km (13,25 km/h), gain de 3'21" depuis le 3 octobre. Objectif sub-24 atteint.
+- Garmin FIT : 5,009 km en 22'38" chronométrés, FC moyenne/maximale 177/200 bpm, 16 m D+. HRM 200 identifiée dans les métadonnées et port confirmé.
+- Negative split d'environ 47 s (GPS) avec dernier km en 4'09". Choix réussi de la meneuse de 23 min, dépassée dans le dernier km ; priorité à la progression durable par l'entraînement.
+- [Fiche de course, analyse et estimations](data/races/2026/2026-12-19-viens-battre-ton-rp-5k.md).
 
 ### Sortie longue de référence
 
@@ -289,18 +295,7 @@ avec une seule sortie de 15 minutes, puis reprise.
 
 ### Courses prévues
 
-**Priorité confirmée le 3 décembre 2026 : le 5 km FFA « Viens battre ton RP » du 19 décembre est l'unique objectif de préparation jusqu'à la course.** Ne pas intégrer d'objectifs spécifiques 10 km aux recommandations ou aux ajustements de charge avant le 3 janvier 2027, date prévue de début du nouveau cycle 10 km. Les deux inscriptions de février et mars sont maintenues ; entre le 19 décembre et le 3 janvier, privilégier la récupération et les activités selon la disponibilité.
-
-- **19 décembre 2026 — Viens battre ton RP (bois de Vincennes, Paris)**
-  - **Inscription confirmée le 15 novembre 2026**.
-  - Départ souhaité entre **10 h et 11 h**, horaire exact non confirmé.
-  - **Distance : 5 km**, parcours officiel des Championnats de France sur l'anneau Raymond-Poulidor (source : FFA, annonce du 4 novembre 2026).
-  - **Rendez-vous / retrait du dossard : chapiteau, Plaine des Jeux du Polygone, route de la Pyramide, 75012 Paris**, à proximité de l'anneau Raymond-Poulidor (source : [page officielle FFA](https://www.athle.fr/contenu/championnats-de-france-du-5-km-2027-paris/7183)).
-  - Accès conseillé : bus 112 ou 201, arrêt Plaine de la Faluère (~100 m) ; métro 1, Château de Vincennes (~1,5 km). Vérifier les éventuelles précisions envoyées par e-mail avant la course.
-  - Épreuve gratuite, chronométrée par puce, avec départ libre entre 9 h et 12 h.
-  - **Objectif principal au 1er décembre : moins de 24 min**, stratégie de travail discutée à 23'40" ; cible de travail Campus Coach corrigée le 5 décembre : 4'41"/km (équivalent 23'25"), non validée par une course de distance confirmée ; cible précédemment consignée à partir des captures : 22'45" (4'33"/km).
-  - Objectif physiologique secondaire : observer une FC très élevée en fin de course et tenter de reproduire ou dépasser les 198 bpm avec la ceinture HRM 200, sans forcer une valeur cardiaque au détriment de la performance ou de la sécurité.
-  - [Plan actif Campus Coach 5 km](plans/2026-12-01-campus-coach-5km-rp.md) : transition adaptée du 30 novembre au 6 décembre, puis deux semaines de préparation spécifique et d'affûtage (7–20 décembre). Le nouveau cycle 10 km est programmé à partir du 3 janvier 2027 ; inscriptions de février et mars inchangées. L'[ancien plan 10 km](plans/2026-11-30-campus-coach-10km.md) est conservé à titre historique.
+**Le 5 km FFA du 19 décembre (objectif prioritaire depuis le 3 décembre) est réalisé en 22'39".** La transition après le [plan 5 km](plans/2026-12-01-campus-coach-5km-rp.md) privilégie récupération et activités selon la disponibilité jusqu'au 3 janvier 2027, date prévue de début du nouveau cycle 10 km. Les deux inscriptions de février et mars sont maintenues. L'[ancien plan 10 km](plans/2026-11-30-campus-coach-10km.md) est conservé à titre historique.
 
 - **7 février 2027 — 10 km des Champs-Élysées (Paris)**
   - Inscription confirmée, catégorie non licencié.
