@@ -1,6 +1,6 @@
 # Profil running
 
-Dernière mise à jour : 2026-12-19
+Dernière mise à jour : 2026-12-21
 
 ## Équipement
 
@@ -97,7 +97,7 @@ Le dernier réglage des applications confirmé est **198 bpm** ; actualisation �
 - Les allures faciles varient selon la fatigue,
   la température et le relief.
 
-### Allures de travail Campus Coach (3 décembre 2026, corrections des 5 et 11 décembre)
+### Allures de travail Campus Coach (3 décembre 2026, mises à jour des 5, 11 et 21 décembre)
 
 Le coureur décide de retenir les estimations du [plan actif 5 km](plans/2026-12-01-campus-coach-5km-rp.md) comme base de travail prioritaire pour la préparation du 19 décembre. **Fonctionnement adaptatif précisé le 11 décembre 2026 par le coureur : Campus Coach ajuste les prescriptions chaque semaine selon les retours de fin de séance, notamment la difficulté ressentie (« trop facile » ou « trop difficile »).** Les allures ci-dessous constituent un instantané de la prescription du 11 décembre, non des constantes physiologiques. Conserver les prescriptions datées successives et comparer chaque activité à sa propre cible (capture contemporaine ou étapes FIT si disponibles), sans appliquer rétroactivement les nouvelles allures. Une variation de prescription ne démontre pas à elle seule une variation de forme :
 
@@ -108,6 +108,8 @@ Le coureur décide de retenir les estimations du [plan actif 5 km](plans/2026-12
 | Allure spécifique 5 km | **4'41"/km** | 12,81 km/h |
 
 L'allure 5 km corrigée par le coureur le 5 décembre (4'41"/km) correspond à **23'25"** sur 5 km. Elle remplace la référence de travail antérieure de 4'33"/km (22'45"), consignée à partir des captures du 1er décembre ; la capture de la prescription du 11 décembre confirme cette correction, ainsi que l'EF à 6'29"–6'59"/km et le S60 à 5'02"/km (références précédemment consignées : EF 6'18"–6'48"/km et S60 4'53"/km). La date exacte d'une éventuelle modification dans l'application n'est pas connue. Ces valeurs sont des estimations Campus Coach à confronter aux séances et à la compétition, et non des seuils mesurés ou un chrono garanti. Ne pas les réduire a priori au profit d'estimations plus conservatrices issues de performances antérieures ; les modèles Daniels et Riegel restent des comparaisons historiques. Réévaluer selon les nouvelles données, le ressenti et la récupération. Le choix de l'allure de départ en compétition reste à affiner.
+
+**Mise à jour du 21 décembre 2026 : S60 à 4'53"/km (12,29 km/h)** pour une séance prévue la semaine suivante, d'après la prescription Campus Coach communiquée par le coureur après son 5 km officiel en 22'39" du 19 décembre. Cette allure (environ 3,1 % de vitesse de plus que le S60 du 11 décembre) devient la référence S60 de travail prioritaire. La prescription est déclarée, sans capture ni détail complet de la séance ; elle ne constitue ni une mesure du seuil physiologique, ni la preuve d'une progression de même amplitude. Les autres allures du 11 décembre restent les dernières documentées, à réévaluer lors du prochain cycle 10 km.
 
 ### VMA
 
